@@ -88,7 +88,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "23.54 WIB"
+      "updated_at": "00.12 WIB"
     },
     {
       "rank": 2,
@@ -177,7 +177,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "23.54 WIB"
+      "updated_at": "00.12 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -502,10 +502,10 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-11-28 23:55:07 WIB",
-    "date": "2026-11-28",
+    "generated_at": "2026-11-29 00:13:54 WIB",
+    "date": "2026-11-29",
     "mode": "FULL_STOCKBIT",
-    "session_label": "PRE_MARKET_WEEKEND (Saturday)",
+    "session_label": "PRE_MARKET_WEEKEND (Sunday)",
     "pipeline_version": "v7.0",
     "session_warning": "⚠️ Screening akhir pekan — referensi persiapan saja, bukan sinyal eksekusi.",
     "mode_warning": null,
