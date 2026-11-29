@@ -88,7 +88,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "23.53 WIB"
+      "updated_at": "00.13 WIB"
     },
     {
       "rank": 2,
@@ -177,7 +177,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "23.53 WIB"
+      "updated_at": "00.13 WIB"
     }
   ],
   "logika_baru_calon_ara": [
@@ -238,8 +238,8 @@
       "m1_last15_green": 10,
       "m1_close_vs_vwap": -2.18,
       "m1_close_pos_intra": 0.538,
-      "m1_high_timing": 0.375,
-      "m1_n_bars": 72,
+      "m1_high_timing": 0.378,
+      "m1_n_bars": 74,
       "m1_data_available": true,
       "above_ma20": true,
       "above_ma50": true,
@@ -266,7 +266,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:54 WIB"
+      "generated_at": "00:14 WIB"
     },
     {
       "ticker": "PSDN",
@@ -355,7 +355,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:53 WIB"
+      "generated_at": "00:14 WIB"
     },
     {
       "ticker": "PICO",
@@ -412,7 +412,7 @@
       "d2_body_pct": 0.0,
       "d2_vol_ratio_ma20": 3.77,
       "m1_last15_green": 13,
-      "m1_close_vs_vwap": -3.99,
+      "m1_close_vs_vwap": -4.01,
       "m1_close_pos_intra": 0.292,
       "m1_high_timing": 0.045,
       "m1_n_bars": 199,
@@ -443,7 +443,7 @@
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:54 WIB"
+      "generated_at": "00:14 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [
@@ -451,7 +451,7 @@
       "ticker": "PSDN",
       "company": "Prasidha Aneka Niaga Tbk",
       "tier": "S",
-      "score": 98,
+      "score": 103,
       "market_data": {
         "close": 141.0,
         "change_pct": 34.29,
@@ -495,7 +495,8 @@
         "Tutup di puncak absolut — tidak ada upper wick",
         "Uptrend penuh: di atas MA20, MA50, MA200",
         "MA20 sedang naik — tren menguat",
-        "Masuk screener volume explosion Stockbit"
+        "Masuk screener volume explosion Stockbit",
+        "Hari Senin — win rate BSJP historis tertinggi"
       ],
       "signals_negative": [
         "Asing jual bersih hari ini — hati-hati"
@@ -767,12 +768,12 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-11-29 23:54:40 WIB",
-    "date": "2026-11-29",
+    "generated_at": "2026-11-30 00:15:32 WIB",
+    "date": "2026-11-30",
     "mode": "FULL_STOCKBIT",
-    "session_label": "PRE_MARKET_WEEKEND (Sunday)",
+    "session_label": "MARKET_DAY",
     "pipeline_version": "v7.0",
-    "session_warning": "⚠️ Screening akhir pekan — referensi persiapan saja, bukan sinyal eksekusi.",
+    "session_warning": null,
     "mode_warning": null,
     "intraday_count": 2,
     "ara_count": 3,
