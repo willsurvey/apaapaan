@@ -18,12 +18,12 @@
         "change_pct": 8.33,
         "value_today": 42116020400,
         "frequency_today": 6807,
-        "iep": 338,
+        "iep": 0,
         "iep_change_pct": 0
       },
       "accumulation": {
         "broker_signal": "Big Acc",
-        "net_foreign_today": 5742099800,
+        "net_foreign_today": 31820104200,
         "net_foreign_3d": 0,
         "acc_score": 55,
         "score_breakdown": {
@@ -46,7 +46,7 @@
         "ob_zone": null,
         "fvg_zone": "308 - 312",
         "strong_low": 296.0,
-        "weak_high": 264.0
+        "weak_high": 266.0
       },
       "entry_plan": {
         "whipsaw_risk": "HIGH",
@@ -84,11 +84,11 @@
       },
       "signals": [
         "✅ Broker Signal: Big Acc",
-        "✅ Net Foreign Buy hari ini: Rp5.7B",
+        "✅ Net Foreign Buy hari ini: Rp31.8B",
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.12 WIB"
+      "updated_at": "17.33 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -161,7 +161,7 @@
         "Monthly RSI kuat (64)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 8.2B)"
+        "Asing beli bersih (Rp 13.1B)"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -195,14 +195,14 @@
       "close": 905.0,
       "near_52w_pct": 90.0,
       "wk_rsi": 59.1,
-      "wk_adx": 43.3,
+      "wk_adx": 43.6,
       "mo_rsi": 81.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (90%) + Wk RSI (59) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (90%) + Wk RSI (59) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (81)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -213,7 +213,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-11-30 17:13:29 WIB",
+    "generated_at": "2026-11-30 17:34:32 WIB",
     "date": "2026-11-30",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -250,10 +250,10 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 77,
-    "after_accumulation": 36,
-    "after_trend": 5,
-    "after_smc": 4,
+    "after_liquidity": 73,
+    "after_accumulation": 37,
+    "after_trend": 4,
+    "after_smc": 3,
     "after_entry": 2,
     "final": 1
   },
