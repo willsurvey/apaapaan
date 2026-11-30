@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-11-30 17:34:32 WIB",
+  "generated_at": "2026-11-30 17:53:50 WIB",
   "date": "2026-11-30",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -18,7 +18,7 @@
   "screening_summary": {
     "universe": 960,
     "after_liquidity": 73,
-    "after_accumulation": 37,
+    "after_accumulation": 47,
     "after_trend": 4,
     "after_smc": 3,
     "after_entry": 2,
@@ -67,15 +67,15 @@
       "accumulation": {
         "broker_signal": "Big Acc",
         "net_foreign_today": 31820104200,
-        "net_foreign_3d": 0,
-        "acc_score": 55,
+        "net_foreign_3d": 10,
+        "acc_score": 80,
         "score_breakdown": {
           "broker": 35,
-          "foreign_1d": 0,
-          "foreign_3d": 0,
+          "foreign_1d": 15,
+          "foreign_3d": 10,
           "candle": 10,
           "volume": 10,
-          "total": 55
+          "total": 80
         }
       },
       "trend": {
@@ -89,7 +89,7 @@
         "ob_zone": null,
         "fvg_zone": "308 - 312",
         "strong_low": 296.0,
-        "weak_high": 266.0
+        "weak_high": 264.0
       },
       "entry_plan": {
         "whipsaw_risk": "HIGH",
@@ -122,16 +122,17 @@
         "risk_note": "Max 2% dari total portofolio"
       },
       "scoring": {
-        "confidence_score": 50,
-        "tier": "MODERATE"
+        "confidence_score": 75,
+        "tier": "HIGH"
       },
       "signals": [
         "✅ Broker Signal: Big Acc",
         "✅ Net Foreign Buy hari ini: Rp31.8B",
+        "✅ Net Foreign Buy 3 hari berturut",
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.33 WIB"
+      "updated_at": "17.53 WIB"
     }
   ]
 }
