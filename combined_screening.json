@@ -4,37 +4,37 @@
   "bsjp_beli_sore_jual_pagi": [],
   "bpjs_beli_pagi_jual_sore": [
     {
-      "ticker": "BRIS",
-      "company": "Bank Syariah Indonesia Tbk.",
+      "ticker": "BUMI",
+      "company": "Bumi Resources Tbk",
       "type": "WATCHLIST_BPJS",
       "formula": "QUIET_CONTINUATION",
-      "score": 40,
+      "score": 45,
       "market_data": {
-        "close": 1220.0,
-        "change_pct": 1.67,
-        "value_today": 48315996500,
-        "net_foreign": 11684098500
+        "close": 144.0,
+        "change_pct": 2.13,
+        "value_today": 750486165800,
+        "net_foreign": 91809123200
       },
       "d1_features": {
-        "body_pct": 2.09,
-        "close_pos_pct": 50.0,
-        "vol_ratio": 0.49,
-        "change_pct": 2.09,
-        "range_pct": 4.1,
-        "upper_wick": 50.0,
+        "body_pct": 2.13,
+        "close_pos_pct": 36.4,
+        "vol_ratio": 0.31,
+        "change_pct": 2.13,
+        "range_pct": 7.64,
+        "upper_wick": 63.6,
         "above_ma20": true,
         "above_ma50": false,
         "above_ma200": false,
-        "atr_pct": 4.51
+        "atr_pct": 6.35
       },
       "trading_plan": {
         "strategy": "Beli di pagi hari (09:00-09:30), jual sore (14:30-15:30)",
-        "entry_range": "1,190 – 1,245",
+        "entry_range": "139 – 147",
         "entry_note": "JANGAN beli langsung. Konfirmasi dulu kriteria pagi hari.",
-        "stop_loss": 1135,
-        "stop_note": "Cut loss jika turun di bawah 1,135 (1 ATR dari entry)",
-        "target_modest": 1245,
-        "target_moderate": 1270,
+        "stop_loss": 130,
+        "stop_note": "Cut loss jika turun di bawah 130 (1 ATR dari entry)",
+        "target_modest": 147,
+        "target_moderate": 150,
         "exit_strategy": "Jual di sesi sore (14:30-15:30 WIB) tanpa menunggu close"
       },
       "morning_confirmation_criteria": [
@@ -47,21 +47,24 @@
       "timing_guide": "Pantau 09:00-09:10. Beli jika terjadi gap down > 3% lalu ada rebound volume stabil. Target jual: sesi sore 14:30-15:30 WIB.",
       "universe_context": {
         "in_mover_types": [
+          "MOVER_TYPE_TOP_VOLUME",
           "MOVER_TYPE_TOP_VALUE",
           "MOVER_TYPE_NET_FOREIGN_BUY",
+          "SCREENER_VOLUME_EXPLOSION",
           "GURU_92_Big Accumula",
           "SCREENER_TOP_VALUE"
         ],
         "from_gainer": false,
-        "from_screener": false
+        "from_screener": true
       },
       "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+2.1%), volume mati (0.49x MA20), close tengah (50%). WR historis: 49.8% (n=1.371)",
+        "Formula: Quiet Continuation — D-1 hijau tipis (+2.1%), volume mati (0.31x MA20), close tengah (36%). WR historis: 49.8% (n=1.371)",
         "Di atas MA20 — support jangka pendek",
-        "Asing beli bersih hari ini (Rp 11.7B)"
+        "Asing beli bersih hari ini (Rp 91.8B)",
+        "Masuk screener volume Stockbit — ada perhatian pasar"
       ],
       "signals_negative": [
-        "Upper wick besar (50%) — tekanan jual D-1"
+        "Upper wick besar (64%) — tekanan jual D-1"
       ],
       "backtest_stats": {
         "formula": "QUIET_CONTINUATION",
@@ -79,29 +82,6 @@
   "swing_trading": [],
   "trend_following": [],
   "position_trading": [
-    {
-      "ticker": "AYAM",
-      "company": "Janu Putra Sejahtera Tbk.",
-      "score": 65,
-      "close": 530.0,
-      "near_52w_pct": 95.5,
-      "wk_rsi": 56.0,
-      "wk_adx": 41.9,
-      "mo_rsi": 72.6,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (95%) + Wk RSI (56) + Wk ADX (42) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (95%) — breakout potential",
-        "Monthly RSI kuat (73)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
     {
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
@@ -129,21 +109,43 @@
       "ticker": "PTBA",
       "company": "Bukit Asam Tbk.",
       "score": 60,
-      "close": 3060.0,
-      "near_52w_pct": 87.7,
+      "close": 3050.0,
+      "near_52w_pct": 87.4,
       "wk_rsi": 61.3,
       "wk_adx": 22.7,
-      "mo_rsi": 64.3,
+      "mo_rsi": 64.1,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (88%) + Wk RSI (61) + Wk ADX (23) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (87%) + Wk RSI (61) + Wk ADX (23) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (64)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
         "Asing beli bersih (Rp 8.2B)"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
+      "ticker": "AYAM",
+      "company": "Janu Putra Sejahtera Tbk.",
+      "score": 55,
+      "close": 525.0,
+      "near_52w_pct": 94.6,
+      "wk_rsi": 56.0,
+      "wk_adx": 41.9,
+      "mo_rsi": 72.5,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (95%) + Wk RSI (56) + Wk ADX (42) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (72)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -174,18 +176,18 @@
       "ticker": "POWR",
       "company": "Cikarang Listrindo Tbk.",
       "score": 55,
-      "close": 910.0,
-      "near_52w_pct": 90.5,
+      "close": 905.0,
+      "near_52w_pct": 90.0,
       "wk_rsi": 59.1,
       "wk_adx": 43.3,
-      "mo_rsi": 82.2,
+      "mo_rsi": 81.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (91%) + Wk RSI (59) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (82)",
+        "Near 52W High (90%) + Wk RSI (59) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (81)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -195,7 +197,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-11-30 14:14:56 WIB",
+    "generated_at": "2026-11-30 14:34:33 WIB",
     "date": "2026-11-30",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -223,8 +225,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5396,
-    "ihsg_change_pct": 1.08,
+    "ihsg_close": 5373,
+    "ihsg_change_pct": 0.66,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -232,10 +234,10 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 74,
+    "after_liquidity": 75,
     "after_accumulation": 31,
-    "after_trend": 3,
-    "after_smc": 2,
+    "after_trend": 2,
+    "after_smc": 1,
     "after_entry": 0,
     "final": 0
   },
