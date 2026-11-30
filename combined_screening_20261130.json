@@ -46,7 +46,7 @@
         "ob_zone": null,
         "fvg_zone": "308 - 312",
         "strong_low": 296.0,
-        "weak_high": 264.0
+        "weak_high": 266.0
       },
       "entry_plan": {
         "whipsaw_risk": "HIGH",
@@ -89,7 +89,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "21.52 WIB"
+      "updated_at": "22.14 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -214,7 +214,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-11-30 21:54:00 WIB",
+    "generated_at": "2026-11-30 22:15:44 WIB",
     "date": "2026-11-30",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
