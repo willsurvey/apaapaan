@@ -53,6 +53,28 @@
       "pipeline": "position_trading"
     },
     {
+      "ticker": "PKPK",
+      "company": "Paragon Karya Perkasa Tbk",
+      "score": 55,
+      "close": 6900.0,
+      "near_52w_pct": 88.2,
+      "wk_rsi": 76.5,
+      "wk_adx": 50.3,
+      "mo_rsi": 91.2,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (88%) + Wk RSI (77) + Wk ADX (50) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (91)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "PTBA",
       "company": "Bukit Asam Tbk.",
       "score": 55,
@@ -75,43 +97,21 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "DEWI",
-      "company": "Dewi Shri Farmindo Tbk.",
+      "ticker": "AALI",
+      "company": "Astra Agro Lestari Tbk.",
       "score": 55,
-      "close": 248.0,
-      "near_52w_pct": 91.9,
-      "wk_rsi": 72.6,
-      "wk_adx": 38.7,
-      "mo_rsi": 73.9,
+      "close": 9325.0,
+      "near_52w_pct": 92.3,
+      "wk_rsi": 63.8,
+      "wk_adx": 23.0,
+      "mo_rsi": 62.4,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (92%) + Wk RSI (73) + Wk ADX (39) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (74)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "BSSR",
-      "company": "Baramulti Suksessarana Tbk.",
-      "score": 55,
-      "close": 4800.0,
-      "near_52w_pct": 91.0,
-      "wk_rsi": 62.6,
-      "wk_adx": 48.8,
-      "mo_rsi": 85.8,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (91%) + Wk RSI (63) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (86)",
+        "Near 52W High (92%) + Wk RSI (64) + Wk ADX (23) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (62)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -121,7 +121,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-01 08:14:53 WIB",
+    "generated_at": "2026-12-01 08:33:26 WIB",
     "date": "2026-12-01",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
