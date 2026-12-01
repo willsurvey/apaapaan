@@ -17,12 +17,12 @@
         "change_pct": 3.92,
         "value_today": 58178610000,
         "frequency_today": 5428,
-        "iep": 1590,
+        "iep": 0,
         "iep_change_pct": 0
       },
       "accumulation": {
         "broker_signal": "Big Acc",
-        "net_foreign_today": 17964253500,
+        "net_foreign_today": 12186140000,
         "net_foreign_3d": 0,
         "acc_score": 45,
         "score_breakdown": {
@@ -83,12 +83,12 @@
       },
       "signals": [
         "✅ Broker Signal: Big Acc",
-        "✅ Net Foreign Buy hari ini: Rp18.0B",
+        "✅ Net Foreign Buy hari ini: Rp12.2B",
         "✅ Harga di zona Order Block aktif",
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.12 WIB"
+      "updated_at": "17.33 WIB"
     },
     {
       "rank": 2,
@@ -107,12 +107,12 @@
         "change_pct": 1.39,
         "value_today": 75916555000,
         "frequency_today": 5522,
-        "iep": 7300,
+        "iep": 0,
         "iep_change_pct": 0
       },
       "accumulation": {
         "broker_signal": "Big Acc",
-        "net_foreign_today": 18059340000,
+        "net_foreign_today": 9720320000,
         "net_foreign_3d": 0,
         "acc_score": 45,
         "score_breakdown": {
@@ -173,11 +173,11 @@
       },
       "signals": [
         "✅ Broker Signal: Big Acc",
-        "✅ Net Foreign Buy hari ini: Rp18.1B",
+        "✅ Net Foreign Buy hari ini: Rp9.7B",
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.12 WIB"
+      "updated_at": "17.33 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -273,7 +273,7 @@
         "Monthly RSI kuat (63)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 13.1B)"
+        "Asing beli bersih (Rp 14.8B)"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -281,7 +281,7 @@
     {
       "ticker": "GULA",
       "company": "Aman Agrindo Tbk.",
-      "score": 55,
+      "score": 60,
       "close": 810.0,
       "near_52w_pct": 93.1,
       "wk_rsi": 55.1,
@@ -295,7 +295,8 @@
         "Near 52W High (93%) + Wk RSI (55) + Wk ADX (33) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (68)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
+        "Di atas MA200 Daily — tren primer bullish",
+        "Asing beli bersih (Rp 4.7B)"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -303,7 +304,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-01 17:14:18 WIB",
+    "generated_at": "2026-12-01 17:34:04 WIB",
     "date": "2026-12-01",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -331,17 +332,17 @@
     }
   },
   "market_context": {
+    "ihsg_close": 5476,
+    "ihsg_change_pct": 1.52,
+    "ihsg_trend": "BEARISH",
+    "ihsg_above_ma50": false,
     "market_safe": true,
-    "warning": null,
-    "ihsg_trend": "UNKNOWN",
-    "ihsg_close": 0,
-    "ihsg_change_pct": 0,
-    "ihsg_above_ma50": true
+    "warning": null
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 75,
-    "after_accumulation": 30,
+    "after_liquidity": 84,
+    "after_accumulation": 27,
     "after_trend": 3,
     "after_smc": 3,
     "after_entry": 3,

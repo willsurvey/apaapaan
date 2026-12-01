@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-01 17:14:18 WIB",
+  "generated_at": "2026-12-01 17:34:04 WIB",
   "date": "2026-12-01",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -8,17 +8,17 @@
   "mode_warning": null,
   "total_saham": 2,
   "market_context": {
+    "ihsg_close": 5476,
+    "ihsg_change_pct": 1.52,
+    "ihsg_trend": "BEARISH",
+    "ihsg_above_ma50": false,
     "market_safe": true,
-    "warning": null,
-    "ihsg_trend": "UNKNOWN",
-    "ihsg_close": 0,
-    "ihsg_change_pct": 0,
-    "ihsg_above_ma50": true
+    "warning": null
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 75,
-    "after_accumulation": 30,
+    "after_liquidity": 84,
+    "after_accumulation": 27,
     "after_trend": 3,
     "after_smc": 3,
     "after_entry": 3,
@@ -60,12 +60,12 @@
         "change_pct": 3.92,
         "value_today": 58178610000,
         "frequency_today": 5428,
-        "iep": 1590,
+        "iep": 0,
         "iep_change_pct": 0
       },
       "accumulation": {
         "broker_signal": "Big Acc",
-        "net_foreign_today": 17964253500,
+        "net_foreign_today": 12186140000,
         "net_foreign_3d": 0,
         "acc_score": 45,
         "score_breakdown": {
@@ -126,12 +126,12 @@
       },
       "signals": [
         "✅ Broker Signal: Big Acc",
-        "✅ Net Foreign Buy hari ini: Rp18.0B",
+        "✅ Net Foreign Buy hari ini: Rp12.2B",
         "✅ Harga di zona Order Block aktif",
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.12 WIB"
+      "updated_at": "17.33 WIB"
     },
     {
       "rank": 2,
@@ -150,12 +150,12 @@
         "change_pct": 1.39,
         "value_today": 75916555000,
         "frequency_today": 5522,
-        "iep": 7300,
+        "iep": 0,
         "iep_change_pct": 0
       },
       "accumulation": {
         "broker_signal": "Big Acc",
-        "net_foreign_today": 18059340000,
+        "net_foreign_today": 9720320000,
         "net_foreign_3d": 0,
         "acc_score": 45,
         "score_breakdown": {
@@ -216,11 +216,11 @@
       },
       "signals": [
         "✅ Broker Signal: Big Acc",
-        "✅ Net Foreign Buy hari ini: Rp18.1B",
+        "✅ Net Foreign Buy hari ini: Rp9.7B",
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.12 WIB"
+      "updated_at": "17.33 WIB"
     }
   ]
 }
