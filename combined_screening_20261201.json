@@ -88,7 +88,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "18.33 WIB"
+      "updated_at": "18.53 WIB"
     },
     {
       "rank": 2,
@@ -99,7 +99,7 @@
         "MOVER_TYPE_TOP_VALUE",
         "MOVER_TYPE_NET_FOREIGN_BUY",
         "SCREENER_VOLUME_EXPLOSION",
-        "GURU_77_Foreign Flow",
+        "GURU_92_Big Accumula",
         "SCREENER_TOP_VALUE"
       ],
       "market_data": {
@@ -178,7 +178,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "18.33 WIB"
+      "updated_at": "18.53 WIB"
     },
     {
       "rank": 3,
@@ -268,7 +268,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "18.33 WIB"
+      "updated_at": "18.53 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -395,7 +395,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-01 18:33:57 WIB",
+    "generated_at": "2026-12-01 18:54:27 WIB",
     "date": "2026-12-01",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
