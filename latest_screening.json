@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-02 04:33:45 WIB",
+  "generated_at": "2026-12-02 04:55:23 WIB",
   "date": "2026-12-02",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -16,12 +16,12 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 960,
+    "universe": 953,
     "after_liquidity": 84,
     "after_accumulation": 50,
-    "after_trend": 7,
-    "after_smc": 5,
-    "after_entry": 5,
+    "after_trend": 6,
+    "after_smc": 4,
+    "after_entry": 4,
     "final": 3
   },
   "config": {
@@ -78,8 +78,8 @@
         }
       },
       "trend": {
-        "ma50": 6840.0,
-        "gap_from_ma50_pct": 5.26,
+        "ma50": 6848.0,
+        "gap_from_ma50_pct": 6.6,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -131,7 +131,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "04.33 WIB"
+      "updated_at": "04.53 WIB"
     },
     {
       "rank": 2,
@@ -168,8 +168,8 @@
         }
       },
       "trend": {
-        "ma50": 4922.0,
-        "gap_from_ma50_pct": 16.83,
+        "ma50": 4946.0,
+        "gap_from_ma50_pct": 19.29,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -221,7 +221,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "04.33 WIB"
+      "updated_at": "04.53 WIB"
     },
     {
       "rank": 3,
@@ -258,8 +258,8 @@
         }
       },
       "trend": {
-        "ma50": 1421.0,
-        "gap_from_ma50_pct": 7.68,
+        "ma50": 1424.0,
+        "gap_from_ma50_pct": 11.69,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -311,7 +311,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "04.33 WIB"
+      "updated_at": "04.53 WIB"
     }
   ]
 }
