@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-02 03:15:31 WIB",
+  "generated_at": "2026-12-02 03:37:06 WIB",
   "date": "2026-12-02",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -16,7 +16,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 945,
+    "universe": 946,
     "after_liquidity": 84,
     "after_accumulation": 50,
     "after_trend": 7,
@@ -131,7 +131,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "03.14 WIB"
+      "updated_at": "03.35 WIB"
     },
     {
       "rank": 2,
@@ -221,7 +221,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "03.14 WIB"
+      "updated_at": "03.35 WIB"
     },
     {
       "rank": 3,
@@ -311,7 +311,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "03.14 WIB"
+      "updated_at": "03.35 WIB"
     }
   ]
 }
