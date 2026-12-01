@@ -88,7 +88,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.53 WIB"
+      "updated_at": "18.13 WIB"
     },
     {
       "rank": 2,
@@ -178,7 +178,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.53 WIB"
+      "updated_at": "18.13 WIB"
     },
     {
       "rank": 3,
@@ -268,13 +268,70 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.53 WIB"
+      "updated_at": "18.13 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
   "bsjp_beli_sore_jual_pagi": [],
   "bpjs_beli_pagi_jual_sore": [],
-  "swing_trading": [],
+  "swing_trading": [
+    {
+      "ticker": "TMPO",
+      "company": "Tempo Inti Media Tbk.",
+      "type": "WATCHLIST_SWING",
+      "score": 50,
+      "market_data": {
+        "close": 284.0,
+        "value_today": 61910942200,
+        "net_foreign": -184912600
+      },
+      "technical": {
+        "stage2": true,
+        "ma50_slope": "+7.4%/10d",
+        "dist_ma20": "+29.4%",
+        "squeeze": "52%",
+        "vol_ratio": "117%",
+        "rsi": 60.5,
+        "atr_pct": "9.8%",
+        "dist_52w_high": "-2.7%",
+        "ma20": 219.55,
+        "ma50": 183.82,
+        "ma200": 145.31
+      },
+      "trading_plan": {
+        "strategy": "Beli sekarang, hold max 20 hari",
+        "entry": 284,
+        "target": 312,
+        "target_pct": "+10%",
+        "stop_loss": 266,
+        "stop_loss_pct": "-6%",
+        "max_hold_days": 20,
+        "exit_rule": "Jual jika sentuh 312 (+10%), ATAU cut loss di 266 (-6%), ATAU jual di hari ke-20.",
+        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
+      },
+      "signals_positive": [
+        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +7.4%/10d",
+        "Squeeze moderat (52%)",
+        "RSI sweet spot (60) — momentum awal uptrend, WR 52.0%",
+        "Di atas MA200 — tren primer bullish",
+        "Dekat 52w high (-2.7%)"
+      ],
+      "signals_negative": [
+        "Overextended (+29.4% di atas MA20)",
+        "Volume belum kering (117%)"
+      ],
+      "backtest_stats": {
+        "golden_setup_pf": "1.60x",
+        "golden_setup_ev": "+2.14%",
+        "golden_setup_wr": "48.8%",
+        "golden_setup_dd": "-5.5%",
+        "total_backtest": "467.390 hari (956 saham IHSG)",
+        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
+      },
+      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
+      "rank": 1
+    }
+  ],
   "trend_following": [],
   "position_trading": [
     {
@@ -395,7 +452,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-01 17:55:05 WIB",
+    "generated_at": "2026-12-01 18:14:57 WIB",
     "date": "2026-12-01",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -406,7 +463,7 @@
     "ara_count": 0,
     "bsjp_count": 0,
     "bpjs_count": 0,
-    "swing_count": 0,
+    "swing_count": 1,
     "trend_count": 0,
     "position_count": 5,
     "ara_disclaimer": "Pipeline ARA v2: deteksi Tipe 1 (Continuation) & Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% dari ARA nyata) tidak terdeteksi dari OHLCV. Precision: 8-15%. Backtest wajib sebelum live trading.",
@@ -433,8 +490,8 @@
   "screening_summary": {
     "universe": 960,
     "after_liquidity": 84,
-    "after_accumulation": 49,
-    "after_trend": 5,
+    "after_accumulation": 50,
+    "after_trend": 6,
     "after_smc": 4,
     "after_entry": 4,
     "final": 3
