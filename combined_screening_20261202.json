@@ -88,7 +88,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "04.53 WIB"
+      "updated_at": "05.13 WIB"
     },
     {
       "rank": 2,
@@ -178,7 +178,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "04.53 WIB"
+      "updated_at": "05.13 WIB"
     },
     {
       "rank": 3,
@@ -268,7 +268,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "04.53 WIB"
+      "updated_at": "05.13 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -395,7 +395,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-02 04:55:23 WIB",
+    "generated_at": "2026-12-02 05:14:58 WIB",
     "date": "2026-12-02",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -431,7 +431,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 953,
+    "universe": 960,
     "after_liquidity": 84,
     "after_accumulation": 50,
     "after_trend": 6,
