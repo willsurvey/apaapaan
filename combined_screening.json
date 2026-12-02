@@ -7,29 +7,6 @@
   "trend_following": [],
   "position_trading": [
     {
-      "ticker": "TMPO",
-      "company": "Tempo Inti Media Tbk.",
-      "score": 65,
-      "close": 284.0,
-      "near_52w_pct": 97.3,
-      "wk_rsi": 62.3,
-      "wk_adx": 46.0,
-      "mo_rsi": 62.9,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (62) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
-        "Monthly RSI kuat (63)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
       "ticker": "AYAM",
       "company": "Janu Putra Sejahtera Tbk.",
       "score": 65,
@@ -76,6 +53,29 @@
       "pipeline": "position_trading"
     },
     {
+      "ticker": "TMPO",
+      "company": "Tempo Inti Media Tbk.",
+      "score": 65,
+      "close": 284.0,
+      "near_52w_pct": 97.3,
+      "wk_rsi": 62.3,
+      "wk_adx": 46.0,
+      "mo_rsi": 62.9,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (97%) + Wk RSI (62) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (97%) — breakout potential",
+        "Monthly RSI kuat (63)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "GULA",
       "company": "Aman Agrindo Tbk.",
       "score": 55,
@@ -98,21 +98,21 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "PTBA",
-      "company": "Bukit Asam Tbk.",
+      "ticker": "PKPK",
+      "company": "Paragon Karya Perkasa Tbk",
       "score": 55,
-      "close": 3090.0,
-      "near_52w_pct": 88.5,
-      "wk_rsi": 60.7,
-      "wk_adx": 21.6,
-      "mo_rsi": 63.0,
+      "close": 6800.0,
+      "near_52w_pct": 86.9,
+      "wk_rsi": 75.3,
+      "wk_adx": 50.3,
+      "mo_rsi": 91.2,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (89%) + Wk RSI (61) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (63)",
+        "Near 52W High (87%) + Wk RSI (75) + Wk ADX (50) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (91)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -122,7 +122,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-02 08:13:39 WIB",
+    "generated_at": "2026-12-02 08:33:57 WIB",
     "date": "2026-12-02",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
