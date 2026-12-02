@@ -36,7 +36,7 @@
       "close": 2340.0,
       "near_52w_pct": 95.9,
       "wk_rsi": 78.5,
-      "wk_adx": 48.1,
+      "wk_adx": 48.2,
       "mo_rsi": 85.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
@@ -124,7 +124,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-02 16:55:05 WIB",
+    "generated_at": "2026-12-02 17:15:16 WIB",
     "date": "2026-12-02",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -161,10 +161,10 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 86,
-    "after_accumulation": 26,
-    "after_trend": 3,
-    "after_smc": 2,
+    "after_liquidity": 85,
+    "after_accumulation": 27,
+    "after_trend": 4,
+    "after_smc": 3,
     "after_entry": 1,
     "final": 0
   },
