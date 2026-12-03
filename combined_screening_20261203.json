@@ -47,7 +47,9 @@
       "timing_guide": "Pantau 09:00-09:10. Beli jika terjadi gap down > 3% lalu ada rebound volume stabil. Target jual: sesi sore 14:30-15:30 WIB.",
       "universe_context": {
         "in_mover_types": [
-          "MOVER_TYPE_NET_FOREIGN_BUY"
+          "MOVER_TYPE_NET_FOREIGN_BUY",
+          "GURU_78_Daily Net Fo",
+          "SCREENER_TOP_VALUE"
         ],
         "from_gainer": false,
         "from_screener": false
@@ -194,7 +196,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-03 20:25:31 WIB",
+    "generated_at": "2026-12-03 20:55:11 WIB",
     "date": "2026-12-03",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -230,12 +232,12 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 326,
-    "after_liquidity": 0,
-    "after_accumulation": 0,
-    "after_trend": 0,
-    "after_smc": 0,
-    "after_entry": 0,
+    "universe": 960,
+    "after_liquidity": 81,
+    "after_accumulation": 32,
+    "after_trend": 6,
+    "after_smc": 4,
+    "after_entry": 1,
     "final": 0
   },
   "config_ara": {
