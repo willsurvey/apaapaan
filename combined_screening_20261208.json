@@ -11,14 +11,14 @@
       "score": 60,
       "market_data": {
         "close": 3800.0,
-        "change_pct": 1.6,
-        "value_today": 27395354000,
+        "change_pct": 1.34,
+        "value_today": 32004228000,
         "net_foreign": 11716437000
       },
       "d1_features": {
         "body_pct": 1.06,
         "close_pos_pct": 63.6,
-        "vol_ratio": 0.17,
+        "vol_ratio": 0.19,
         "change_pct": 1.6,
         "range_pct": 2.89,
         "upper_wick": 36.4,
@@ -56,7 +56,7 @@
         "from_screener": false
       },
       "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+1.1%), volume mati (0.17x MA20), close tengah (64%). WR historis: 49.8% (n=1.371)",
+        "Formula: Quiet Continuation — D-1 hijau tipis (+1.1%), volume mati (0.19x MA20), close tengah (64%). WR historis: 49.8% (n=1.371)",
         "Di atas MA20 — support jangka pendek",
         "Di atas MA50 — tren menengah masih ok",
         "Range D-1 kecil (2.9%) — noise rendah besok",
@@ -84,13 +84,13 @@
       "market_data": {
         "close": 482.0,
         "change_pct": 2.99,
-        "value_today": 13936910000,
+        "value_today": 15642532400,
         "net_foreign": 1230796600
       },
       "d1_features": {
         "body_pct": 2.12,
         "close_pos_pct": 66.7,
-        "vol_ratio": 0.15,
+        "vol_ratio": 0.17,
         "change_pct": 2.99,
         "range_pct": 3.73,
         "upper_wick": 33.3,
@@ -129,7 +129,7 @@
         "from_screener": false
       },
       "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+2.1%), volume mati (0.15x MA20), close tengah (67%). WR historis: 49.8% (n=1.371)",
+        "Formula: Quiet Continuation — D-1 hijau tipis (+2.1%), volume mati (0.17x MA20), close tengah (67%). WR historis: 49.8% (n=1.371)",
         "Di atas MA20 — support jangka pendek",
         "Asing beli bersih hari ini (Rp 1.2B)"
       ],
@@ -147,37 +147,37 @@
       "rank": 2
     },
     {
-      "ticker": "ENRG",
-      "company": "Energi Mega Persada Tbk.",
+      "ticker": "BULL",
+      "company": "Buana Lintas Lautan Tbk.",
       "type": "WATCHLIST_BPJS",
       "formula": "QUIET_CONTINUATION",
-      "score": 50,
+      "score": 35,
       "market_data": {
-        "close": 695.0,
-        "change_pct": 2.94,
-        "value_today": 11948618000,
-        "net_foreign": 2473618000
+        "close": 254.0,
+        "change_pct": 2.42,
+        "value_today": 13521908000,
+        "net_foreign": -538113600
       },
       "d1_features": {
-        "body_pct": 2.21,
-        "close_pos_pct": 66.7,
-        "vol_ratio": 0.11,
-        "change_pct": 2.21,
-        "range_pct": 4.32,
-        "upper_wick": 33.3,
+        "body_pct": 1.6,
+        "close_pos_pct": 50.0,
+        "vol_ratio": 0.22,
+        "change_pct": 2.42,
+        "range_pct": 3.15,
+        "upper_wick": 50.0,
         "above_ma20": true,
         "above_ma50": false,
         "above_ma200": false,
-        "atr_pct": 7.4
+        "atr_pct": 6.19
       },
       "trading_plan": {
         "strategy": "Beli di pagi hari (09:00-09:30), jual sore (14:30-15:30)",
-        "entry_range": "670 – 710",
+        "entry_range": "248 – 260",
         "entry_note": "JANGAN beli langsung. Konfirmasi dulu kriteria pagi hari.",
-        "stop_loss": 620,
-        "stop_note": "Cut loss jika turun di bawah 620 (1 ATR dari entry)",
-        "target_modest": 710,
-        "target_moderate": 725,
+        "stop_loss": 232,
+        "stop_note": "Cut loss jika turun di bawah 232 (1 ATR dari entry)",
+        "target_modest": 260,
+        "target_moderate": 264,
         "exit_strategy": "Jual di sesi sore (14:30-15:30 WIB) tanpa menunggu close"
       },
       "morning_confirmation_criteria": [
@@ -192,19 +192,19 @@
         "in_mover_types": [
           "MOVER_TYPE_TOP_VOLUME",
           "MOVER_TYPE_TOP_VALUE",
-          "MOVER_TYPE_NET_FOREIGN_BUY",
-          "GURU_92_Big Accumula",
+          "GURU_94_Bandar Bulli",
           "SCREENER_TOP_VALUE"
         ],
         "from_gainer": false,
         "from_screener": false
       },
       "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+2.2%), volume mati (0.11x MA20), close tengah (67%). WR historis: 49.8% (n=1.371)",
-        "Di atas MA20 — support jangka pendek",
-        "Asing beli bersih hari ini (Rp 2.5B)"
+        "Formula: Quiet Continuation — D-1 hijau tipis (+1.6%), volume mati (0.22x MA20), close tengah (50%). WR historis: 49.8% (n=1.371)",
+        "Di atas MA20 — support jangka pendek"
       ],
-      "signals_negative": [],
+      "signals_negative": [
+        "Upper wick besar (50%) — tekanan jual D-1"
+      ],
       "backtest_stats": {
         "formula": "QUIET_CONTINUATION",
         "win_rate": "49.8%",
@@ -216,78 +216,6 @@
       },
       "disclaimer": "⚠️ INI WATCHLIST, BUKAN SINYAL BELI. Formula QUIET_CONTINUATION dari backtest forward-looking 789.792 hari trading IHSG. WAJIB konfirmasi real-time pagi hari (lihat morning_confirmation_criteria). Tanpa konfirmasi, JANGAN eksekusi.",
       "rank": 3
-    },
-    {
-      "ticker": "BRMS",
-      "company": "Bumi Resources Minerals Tbk.",
-      "type": "WATCHLIST_BPJS",
-      "formula": "QUIET_CONTINUATION",
-      "score": 30,
-      "market_data": {
-        "close": 306.0,
-        "change_pct": 2.68,
-        "value_today": 66300271600,
-        "net_foreign": -25419106000
-      },
-      "d1_features": {
-        "body_pct": 2.0,
-        "close_pos_pct": 50.0,
-        "vol_ratio": 0.18,
-        "change_pct": 2.68,
-        "range_pct": 3.92,
-        "upper_wick": 50.0,
-        "above_ma20": true,
-        "above_ma50": false,
-        "above_ma200": false,
-        "atr_pct": 8.03
-      },
-      "trading_plan": {
-        "strategy": "Beli di pagi hari (09:00-09:30), jual sore (14:30-15:30)",
-        "entry_range": "296 – 312",
-        "entry_note": "JANGAN beli langsung. Konfirmasi dulu kriteria pagi hari.",
-        "stop_loss": 272,
-        "stop_note": "Cut loss jika turun di bawah 272 (1 ATR dari entry)",
-        "target_modest": 312,
-        "target_moderate": 318,
-        "exit_strategy": "Jual di sesi sore (14:30-15:30 WIB) tanpa menunggu close"
-      },
-      "morning_confirmation_criteria": [
-        "⚠️ WAJIB: Utamakan jika terjadi Gap Down > 3% saat open untuk risk/reward terbaik",
-        "✅ Skenario Gap Down >3% memiliki Profit Factor 6.78x & Win Rate 44.5%",
-        "✅ Volume 15 menit pertama normal/stabil di atas rata-rata",
-        "❌ JANGAN BELI jika Gap Up > 3% (euforia rawan bull trap, PF hanya 0.3x)",
-        "❌ JANGAN BELI jika langsung longsor drastis tanpa rebound dari low"
-      ],
-      "timing_guide": "Pantau 09:00-09:10. Beli jika terjadi gap down > 3% lalu ada rebound volume stabil. Target jual: sesi sore 14:30-15:30 WIB.",
-      "universe_context": {
-        "in_mover_types": [
-          "MOVER_TYPE_TOP_VOLUME",
-          "MOVER_TYPE_TOP_VALUE",
-          "GURU_78_Daily Net Fo",
-          "SCREENER_TOP_VALUE"
-        ],
-        "from_gainer": false,
-        "from_screener": false
-      },
-      "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+2.0%), volume mati (0.18x MA20), close tengah (50%). WR historis: 49.8% (n=1.371)",
-        "Di atas MA20 — support jangka pendek"
-      ],
-      "signals_negative": [
-        "Upper wick besar (50%) — tekanan jual D-1",
-        "Asing jual bersih besar — hati-hati gap down"
-      ],
-      "backtest_stats": {
-        "formula": "QUIET_CONTINUATION",
-        "win_rate": "49.8%",
-        "sample_size": "n=1.371",
-        "profit_factor": "1.04x",
-        "total_backtest": "789.792 hari trading IHSG (956 saham)",
-        "gap_down_sweet_spot": "Gap Down >2%: WR 30.2%, upside +3.75%, DD -0.88%",
-        "gap_up_danger": "Gap Up >5%: WR 11.8%, DD -6.67% — HINDARI"
-      },
-      "disclaimer": "⚠️ INI WATCHLIST, BUKAN SINYAL BELI. Formula QUIET_CONTINUATION dari backtest forward-looking 789.792 hari trading IHSG. WAJIB konfirmasi real-time pagi hari (lihat morning_confirmation_criteria). Tanpa konfirmasi, JANGAN eksekusi.",
-      "rank": 4
     }
   ],
   "swing_trading": [],
@@ -320,17 +248,17 @@
       "ticker": "BDMN",
       "company": "Bank Danamon Indonesia Tbk.",
       "score": 65,
-      "close": 4890.0,
-      "near_52w_pct": 96.4,
-      "wk_rsi": 58.3,
+      "close": 4850.0,
+      "near_52w_pct": 95.6,
+      "wk_rsi": 57.4,
       "wk_adx": 29.3,
-      "mo_rsi": 72.9,
+      "mo_rsi": 72.7,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (96%) + Wk RSI (58) + Wk ADX (29) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (96%) + Wk RSI (57) + Wk ADX (29) — WR 38.7% (hit +20%, 60 hari)",
         "Sangat dekat ATH (96%) — breakout potential",
         "Monthly RSI kuat (73)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
@@ -343,19 +271,19 @@
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
       "score": 65,
-      "close": 1060.0,
-      "near_52w_pct": 96.4,
-      "wk_rsi": 57.1,
+      "close": 1065.0,
+      "near_52w_pct": 96.8,
+      "wk_rsi": 58.5,
       "wk_adx": 46.2,
-      "mo_rsi": 84.3,
+      "mo_rsi": 84.5,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (96%) + Wk RSI (57) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (96%) — breakout potential",
-        "Monthly RSI kuat (84)",
+        "Near 52W High (97%) + Wk RSI (59) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (97%) — breakout potential",
+        "Monthly RSI kuat (85)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -366,17 +294,17 @@
       "ticker": "POLA",
       "company": "Pool Advista Finance Tbk.",
       "score": 60,
-      "close": 136.0,
-      "near_52w_pct": 93.2,
-      "wk_rsi": 73.2,
+      "close": 137.0,
+      "near_52w_pct": 93.8,
+      "wk_rsi": 73.3,
       "wk_adx": 44.5,
-      "mo_rsi": 69.9,
+      "mo_rsi": 70.0,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (73) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (94%) + Wk RSI (73) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (70)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
@@ -389,18 +317,18 @@
       "ticker": "MANG",
       "company": "Manggung Polahraya Tbk.",
       "score": 55,
-      "close": 84.0,
-      "near_52w_pct": 86.6,
-      "wk_rsi": 72.6,
+      "close": 86.0,
+      "near_52w_pct": 88.7,
+      "wk_rsi": 74.2,
       "wk_adx": 24.4,
-      "mo_rsi": 61.9,
+      "mo_rsi": 62.6,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (87%) + Wk RSI (73) + Wk ADX (24) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (62)",
+        "Near 52W High (89%) + Wk RSI (74) + Wk ADX (24) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (63)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -410,7 +338,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-08 09:53:25 WIB",
+    "generated_at": "2026-12-08 10:14:33 WIB",
     "date": "2026-12-08",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -420,7 +348,7 @@
     "intraday_count": 0,
     "ara_count": 0,
     "bsjp_count": 0,
-    "bpjs_count": 4,
+    "bpjs_count": 3,
     "swing_count": 0,
     "trend_count": 0,
     "position_count": 5,
@@ -438,8 +366,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5385,
-    "ihsg_change_pct": 0.52,
+    "ihsg_close": 5384,
+    "ihsg_change_pct": 0.5,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -447,7 +375,7 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 56,
+    "after_liquidity": 63,
     "after_accumulation": 0,
     "after_trend": 0,
     "after_smc": 0,
