@@ -87,7 +87,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.53 WIB"
+      "updated_at": "18.13 WIB"
     },
     {
       "rank": 2,
@@ -175,7 +175,7 @@
         "✅ Harga di zona Order Block aktif"
       ],
       "warnings": [],
-      "updated_at": "17.53 WIB"
+      "updated_at": "18.13 WIB"
     },
     {
       "rank": 3,
@@ -262,7 +262,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.53 WIB"
+      "updated_at": "18.13 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -459,7 +459,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-10 17:54:01 WIB",
+    "generated_at": "2026-12-10 18:14:36 WIB",
     "date": "2026-12-10",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -497,7 +497,7 @@
   "screening_summary": {
     "universe": 960,
     "after_liquidity": 79,
-    "after_accumulation": 31,
+    "after_accumulation": 35,
     "after_trend": 7,
     "after_smc": 6,
     "after_entry": 6,
