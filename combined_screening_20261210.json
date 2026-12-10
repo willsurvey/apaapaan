@@ -16,12 +16,12 @@
         "change_pct": 2.01,
         "value_today": 47807115000,
         "frequency_today": 4633,
-        "iep": 7600,
+        "iep": 0,
         "iep_change_pct": 0
       },
       "accumulation": {
         "broker_signal": "Big Acc",
-        "net_foreign_today": 8809580000,
+        "net_foreign_today": 25191485000,
         "net_foreign_3d": 10,
         "acc_score": 65,
         "score_breakdown": {
@@ -82,12 +82,12 @@
       },
       "signals": [
         "✅ Broker Signal: Big Acc",
-        "✅ Net Foreign Buy hari ini: Rp8.8B",
+        "✅ Net Foreign Buy hari ini: Rp25.2B",
         "✅ Net Foreign Buy 3 hari berturut",
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.13 WIB"
+      "updated_at": "17.33 WIB"
     },
     {
       "rank": 2,
@@ -104,12 +104,12 @@
         "change_pct": 2.68,
         "value_today": 8880874500,
         "frequency_today": 3103,
-        "iep": 1530,
+        "iep": 0,
         "iep_change_pct": 0
       },
       "accumulation": {
         "broker_signal": "Big Acc",
-        "net_foreign_today": 1949794000,
+        "net_foreign_today": 3222085500,
         "net_foreign_3d": 10,
         "acc_score": 65,
         "score_breakdown": {
@@ -170,12 +170,12 @@
       },
       "signals": [
         "✅ Broker Signal: Big Acc",
-        "✅ Net Foreign Buy hari ini: Rp1.9B",
+        "✅ Net Foreign Buy hari ini: Rp3.2B",
         "✅ Net Foreign Buy 3 hari berturut",
         "✅ Harga di zona Order Block aktif"
       ],
       "warnings": [],
-      "updated_at": "17.13 WIB"
+      "updated_at": "17.33 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -186,12 +186,12 @@
       "company": "Timah Tbk.",
       "type": "WATCHLIST_BPJS",
       "formula": "QUIET_CONTINUATION",
-      "score": 40,
+      "score": 50,
       "market_data": {
         "close": 3200.0,
         "change_pct": 1.27,
         "value_today": 41000424000,
-        "net_foreign": -2295137000
+        "net_foreign": 5879863000
       },
       "d1_features": {
         "body_pct": 1.59,
@@ -226,6 +226,7 @@
       "universe_context": {
         "in_mover_types": [
           "MOVER_TYPE_TOP_VALUE",
+          "MOVER_TYPE_NET_FOREIGN_BUY",
           "GURU_78_Daily Net Fo",
           "SCREENER_TOP_VALUE"
         ],
@@ -234,11 +235,10 @@
       },
       "signals_positive": [
         "Formula: Quiet Continuation — D-1 hijau tipis (+1.6%), volume mati (0.30x MA20), close tengah (64%). WR historis: 49.8% (n=1.371)",
-        "Di atas MA20 — support jangka pendek"
+        "Di atas MA20 — support jangka pendek",
+        "Asing beli bersih hari ini (Rp 5.9B)"
       ],
-      "signals_negative": [
-        "Asing jual bersih besar — hati-hati gap down"
-      ],
+      "signals_negative": [],
       "backtest_stats": {
         "formula": "QUIET_CONTINUATION",
         "win_rate": "49.8%",
@@ -281,7 +281,7 @@
     {
       "ticker": "TMPO",
       "company": "Tempo Inti Media Tbk.",
-      "score": 55,
+      "score": 60,
       "close": 264.0,
       "near_52w_pct": 90.4,
       "wk_rsi": 55.8,
@@ -295,7 +295,8 @@
         "Near 52W High (90%) + Wk RSI (56) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (68)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
+        "Di atas MA200 Daily — tren primer bullish",
+        "Asing beli bersih (Rp 0.8B)"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -371,7 +372,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-10 17:15:13 WIB",
+    "generated_at": "2026-12-10 17:34:15 WIB",
     "date": "2026-12-10",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -409,8 +410,8 @@
   "screening_summary": {
     "universe": 960,
     "after_liquidity": 79,
-    "after_accumulation": 26,
-    "after_trend": 4,
+    "after_accumulation": 25,
+    "after_trend": 3,
     "after_smc": 3,
     "after_entry": 3,
     "final": 2
