@@ -85,7 +85,7 @@
         "✅ Swing Structure: BULLISH"
       ],
       "warnings": [],
-      "updated_at": "16.34 WIB"
+      "updated_at": "16.53 WIB"
     }
   ],
   "logika_baru_calon_ara": [
@@ -139,14 +139,14 @@
       "d1_close_pos": 0.533,
       "d1_bullish": true,
       "d1_range_expansion": 6.38,
-      "d1_value_rp": 3837737400000,
+      "d1_value_rp": 3837732420000,
       "d2_change_pct": -0.44,
       "d2_body_pct": 0.0,
       "d2_vol_ratio_ma20": 0.54,
       "m1_last15_green": 13,
-      "m1_close_vs_vwap": -1.99,
+      "m1_close_vs_vwap": -1.15,
       "m1_close_pos_intra": 0.512,
-      "m1_high_timing": 0.45,
+      "m1_high_timing": 0.447,
       "m1_n_bars": 309,
       "m1_data_available": true,
       "above_ma20": true,
@@ -173,7 +173,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "16:35 WIB"
+      "generated_at": "16:53 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -368,7 +368,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-10 16:36:05 WIB",
+    "generated_at": "2026-12-10 16:54:20 WIB",
     "date": "2026-12-10",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
