@@ -1,6 +1,6 @@
 {
   "status": "no_signal",
-  "generated_at": "2026-12-11 17:55:59 WIB",
+  "generated_at": "2026-12-11 18:13:43 WIB",
   "date": "2026-12-11",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -18,7 +18,7 @@
   "screening_summary": {
     "universe": 960,
     "after_liquidity": 68,
-    "after_accumulation": 14,
+    "after_accumulation": 16,
     "after_trend": 5,
     "after_smc": 4,
     "after_entry": 1,
