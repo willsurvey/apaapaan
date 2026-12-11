@@ -1,6 +1,6 @@
 {
   "status": "no_signal",
-  "generated_at": "2026-12-11 09:53:23 WIB",
+  "generated_at": "2026-12-11 10:13:27 WIB",
   "date": "2026-12-11",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -8,8 +8,8 @@
   "mode_warning": null,
   "total_saham": 0,
   "market_context": {
-    "ihsg_close": 5258,
-    "ihsg_change_pct": -1.02,
+    "ihsg_close": 5235,
+    "ihsg_change_pct": -1.45,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -17,7 +17,7 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 47,
+    "after_liquidity": 48,
     "after_accumulation": 15,
     "after_trend": 1,
     "after_smc": 0,

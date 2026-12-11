@@ -53,6 +53,28 @@
       "pipeline": "position_trading"
     },
     {
+      "ticker": "DEWI",
+      "company": "Dewi Shri Farmindo Tbk.",
+      "score": 55,
+      "close": 264.0,
+      "near_52w_pct": 93.0,
+      "wk_rsi": 72.8,
+      "wk_adx": 40.5,
+      "mo_rsi": 75.3,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (93%) + Wk RSI (73) + Wk ADX (40) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (75)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "AYAM",
       "company": "Janu Putra Sejahtera Tbk.",
       "score": 55,
@@ -78,40 +100,18 @@
       "ticker": "AALI",
       "company": "Astra Agro Lestari Tbk.",
       "score": 55,
-      "close": 9375.0,
-      "near_52w_pct": 92.8,
-      "wk_rsi": 59.5,
+      "close": 9300.0,
+      "near_52w_pct": 92.1,
+      "wk_rsi": 58.7,
       "wk_adx": 22.1,
-      "mo_rsi": 63.5,
+      "mo_rsi": 63.1,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (60) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (92%) + Wk RSI (59) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (63)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "ASGR",
-      "company": "Astra Graphia Tbk.",
-      "score": 55,
-      "close": 2260.0,
-      "near_52w_pct": 92.6,
-      "wk_rsi": 74.1,
-      "wk_adx": 47.8,
-      "mo_rsi": 82.7,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (74) + Wk ADX (48) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (83)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -121,7 +121,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-11 09:53:23 WIB",
+    "generated_at": "2026-12-11 10:13:27 WIB",
     "date": "2026-12-11",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -149,8 +149,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5258,
-    "ihsg_change_pct": -1.02,
+    "ihsg_close": 5235,
+    "ihsg_change_pct": -1.45,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -158,7 +158,7 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 47,
+    "after_liquidity": 48,
     "after_accumulation": 15,
     "after_trend": 1,
     "after_smc": 0,
