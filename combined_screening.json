@@ -86,7 +86,7 @@
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "05:33 WIB"
+      "generated_at": "05:53 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -190,7 +190,7 @@
       "close": 2270.0,
       "near_52w_pct": 93.0,
       "wk_rsi": 74.7,
-      "wk_adx": 47.8,
+      "wk_adx": 47.9,
       "mo_rsi": 83.1,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
@@ -208,7 +208,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-12 05:33:53 WIB",
+    "generated_at": "2026-12-12 05:54:45 WIB",
     "date": "2026-12-12",
     "mode": "FULL_STOCKBIT",
     "session_label": "PRE_MARKET_WEEKEND (Saturday)",
