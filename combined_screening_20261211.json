@@ -12,13 +12,13 @@
       "market_data": {
         "close": 1430.0,
         "change_pct": 0.35,
-        "value_today": 21522762500,
+        "value_today": 23383549000,
         "net_foreign": 4228144500
       },
       "d1_features": {
         "body_pct": 1.06,
         "close_pos_pct": 60.0,
-        "vol_ratio": 0.28,
+        "vol_ratio": 0.29,
         "change_pct": 0.35,
         "range_pct": 3.5,
         "upper_wick": 40.0,
@@ -56,7 +56,7 @@
         "from_screener": false
       },
       "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+1.1%), volume mati (0.28x MA20), close tengah (60%). WR historis: 49.8% (n=1.371)",
+        "Formula: Quiet Continuation — D-1 hijau tipis (+1.1%), volume mati (0.29x MA20), close tengah (60%). WR historis: 49.8% (n=1.371)",
         "Di atas MA20 — support jangka pendek",
         "Asing beli bersih hari ini (Rp 4.2B)"
       ],
@@ -83,44 +83,21 @@
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
       "score": 65,
-      "close": 1065.0,
-      "near_52w_pct": 96.8,
-      "wk_rsi": 58.5,
+      "close": 1060.0,
+      "near_52w_pct": 96.4,
+      "wk_rsi": 57.1,
       "wk_adx": 46.2,
-      "mo_rsi": 84.5,
+      "mo_rsi": 84.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (59) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
-        "Monthly RSI kuat (85)",
+        "Near 52W High (96%) + Wk RSI (57) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
+        "Monthly RSI kuat (84)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "TMPO",
-      "company": "Tempo Inti Media Tbk.",
-      "score": 60,
-      "close": 262.0,
-      "near_52w_pct": 89.7,
-      "wk_rsi": 55.6,
-      "wk_adx": 45.9,
-      "mo_rsi": 67.8,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (90%) + Wk RSI (56) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (68)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 0.8B)"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -151,18 +128,18 @@
       "ticker": "PKPK",
       "company": "Paragon Karya Perkasa Tbk",
       "score": 55,
-      "close": 6800.0,
-      "near_52w_pct": 86.9,
-      "wk_rsi": 71.3,
+      "close": 6825.0,
+      "near_52w_pct": 87.2,
+      "wk_rsi": 71.5,
       "wk_adx": 49.7,
-      "mo_rsi": 90.4,
+      "mo_rsi": 90.7,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
         "Near 52W High (87%) + Wk RSI (71) + Wk ADX (50) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (90)",
+        "Monthly RSI kuat (91)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -170,33 +147,53 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "BDMN",
-      "company": "Bank Danamon Indonesia Tbk.",
+      "ticker": "AYAM",
+      "company": "Janu Putra Sejahtera Tbk.",
       "score": 55,
-      "close": 4830.0,
-      "near_52w_pct": 95.2,
-      "wk_rsi": 57.0,
-      "wk_adx": 29.3,
-      "mo_rsi": 72.6,
-      "wk_obv_above_ma": false,
+      "close": 575.0,
+      "near_52w_pct": 92.0,
+      "wk_rsi": 64.4,
+      "wk_adx": 44.6,
+      "mo_rsi": 74.1,
+      "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (95%) + Wk RSI (57) + Wk ADX (29) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (95%) — breakout potential",
-        "Monthly RSI kuat (73)",
+        "Near 52W High (92%) + Wk RSI (64) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (74)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
-      "signals_negative": [
-        "Weekly OBV di bawah MA20"
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
+      "ticker": "AALI",
+      "company": "Astra Agro Lestari Tbk.",
+      "score": 55,
+      "close": 9275.0,
+      "near_52w_pct": 91.8,
+      "wk_rsi": 58.5,
+      "wk_adx": 22.1,
+      "mo_rsi": 62.9,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (92%) + Wk RSI (58) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (63)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
       ],
+      "signals_negative": [],
       "pipeline": "position_trading"
     }
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-11 14:35:12 WIB",
+    "generated_at": "2026-12-11 14:54:40 WIB",
     "date": "2026-12-11",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -224,8 +221,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5210,
-    "ihsg_change_pct": -1.91,
+    "ihsg_close": 5208,
+    "ihsg_change_pct": -1.95,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -233,10 +230,10 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 69,
+    "after_liquidity": 72,
     "after_accumulation": 20,
-    "after_trend": 2,
-    "after_smc": 1,
+    "after_trend": 3,
+    "after_smc": 2,
     "after_entry": 1,
     "final": 0
   },
