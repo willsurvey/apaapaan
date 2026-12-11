@@ -40,23 +40,23 @@
       "d1_date": "2026-12-11",
       "d1_close": 8500.0,
       "d1_open": 8350.0,
-      "d1_high": 9900.0,
+      "d1_high": 9875.0,
       "d1_low": 8100.0,
       "d1_change_pct": 3.03,
       "d1_vol_ratio_ma20": 19.84,
       "d1_vol_ratio_ma5": 36.95,
-      "d1_body_pct": 0.083,
-      "d1_upper_wick": 0.778,
-      "d1_lower_wick": 0.139,
-      "d1_close_pos": 0.222,
+      "d1_body_pct": 0.085,
+      "d1_upper_wick": 0.775,
+      "d1_lower_wick": 0.141,
+      "d1_close_pos": 0.225,
       "d1_bullish": true,
-      "d1_range_expansion": 11.41,
+      "d1_range_expansion": 11.25,
       "d1_value_rp": 593640000000,
       "d2_change_pct": 2.48,
       "d2_body_pct": 0.727,
       "d2_vol_ratio_ma20": 1.68,
       "m1_last15_green": 10,
-      "m1_close_vs_vwap": -4.51,
+      "m1_close_vs_vwap": -2.87,
       "m1_close_pos_intra": 0.222,
       "m1_high_timing": 0.67,
       "m1_n_bars": 188,
@@ -71,23 +71,23 @@
         "Volume D-1 ekstrem: 19.8x MA20 (tier-2 ≥6x)",
         "Volume D-2 elevated: 1.7x MA20 (akumulasi dini)",
         "Upper wick rejection: 0.78 (smart money absorption)",
-        "Body kecil D-1: 0.08 (candle akumulasi)",
-        "Close pos rendah: 0.22 (buyers absorbed selling)",
-        "Range expansion: 11.4x avg-5d",
+        "Body kecil D-1: 0.09 (candle akumulasi)",
+        "Close pos rendah: 0.23 (buyers absorbed selling)",
+        "Range expansion: 11.2x avg-5d",
         "Harga di atas MA20",
         "5d trend sehat: +6.9%",
         "Broker signal: Big Accumulation (+10 poin)"
       ],
       "signals_negative": [
         "Closing flat bias: 7/14 bar flat — indikasi tidak aktif",
-        "Close di bawah VWAP: -4.5%"
+        "Close di bawah VWAP: -2.9%"
       ],
       "universe_sources": [
         "GURU_92",
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "19:54 WIB"
+      "generated_at": "20:13 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -209,7 +209,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-11 19:55:02 WIB",
+    "generated_at": "2026-12-11 20:14:27 WIB",
     "date": "2026-12-11",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
