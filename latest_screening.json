@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-14 16:16:03 WIB",
+  "generated_at": "2026-12-14 16:33:32 WIB",
   "date": "2026-12-14",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -8,8 +8,8 @@
   "mode_warning": null,
   "total_saham": 1,
   "market_context": {
-    "ihsg_close": 5184,
-    "ihsg_change_pct": -0.18,
+    "ihsg_close": 5170,
+    "ihsg_change_pct": -0.46,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -56,8 +56,8 @@
       "market_data": {
         "close": 2850,
         "change_pct": 2.89,
-        "value_today": 25396424000,
-        "frequency_today": 2596,
+        "value_today": 25520969000,
+        "frequency_today": 2611,
         "iep": 2850,
         "iep_change_pct": 0
       },
@@ -77,7 +77,7 @@
       },
       "trend": {
         "ma50": 2628.0,
-        "gap_from_ma50_pct": 8.82,
+        "gap_from_ma50_pct": 8.45,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -127,7 +127,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "16.14 WIB"
+      "updated_at": "16.32 WIB"
     }
   ]
 }
