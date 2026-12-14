@@ -8,33 +8,33 @@
       "company": "Indosat Tbk",
       "type": "WATCHLIST_BPJS",
       "formula": "QUIET_CONTINUATION",
-      "score": 45,
+      "score": 55,
       "market_data": {
-        "close": 1445.0,
+        "close": 1450.0,
         "change_pct": 1.75,
-        "value_today": 16043507000,
+        "value_today": 17624693500,
         "net_foreign": 6354239000
       },
       "d1_features": {
-        "body_pct": 1.05,
-        "close_pos_pct": 50.0,
-        "vol_ratio": 0.21,
-        "change_pct": 1.4,
-        "range_pct": 2.08,
-        "upper_wick": 50.0,
+        "body_pct": 1.4,
+        "close_pos_pct": 66.7,
+        "vol_ratio": 0.23,
+        "change_pct": 1.75,
+        "range_pct": 2.07,
+        "upper_wick": 33.3,
         "above_ma20": true,
         "above_ma50": false,
         "above_ma200": false,
-        "atr_pct": 3.91
+        "atr_pct": 3.89
       },
       "trading_plan": {
         "strategy": "Beli di pagi hari (09:00-09:30), jual sore (14:30-15:30)",
-        "entry_range": "1,415 – 1,475",
+        "entry_range": "1,420 – 1,480",
         "entry_note": "JANGAN beli langsung. Konfirmasi dulu kriteria pagi hari.",
-        "stop_loss": 1360,
-        "stop_note": "Cut loss jika turun di bawah 1,360 (1 ATR dari entry)",
-        "target_modest": 1475,
-        "target_moderate": 1505,
+        "stop_loss": 1365,
+        "stop_note": "Cut loss jika turun di bawah 1,365 (1 ATR dari entry)",
+        "target_modest": 1480,
+        "target_moderate": 1510,
         "exit_strategy": "Jual di sesi sore (14:30-15:30 WIB) tanpa menunggu close"
       },
       "morning_confirmation_criteria": [
@@ -56,14 +56,12 @@
         "from_screener": false
       },
       "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+1.1%), volume mati (0.21x MA20), close tengah (50%). WR historis: 49.8% (n=1.371)",
+        "Formula: Quiet Continuation — D-1 hijau tipis (+1.4%), volume mati (0.23x MA20), close tengah (67%). WR historis: 49.8% (n=1.371)",
         "Di atas MA20 — support jangka pendek",
         "Range D-1 kecil (2.1%) — noise rendah besok",
         "Asing beli bersih hari ini (Rp 6.4B)"
       ],
-      "signals_negative": [
-        "Upper wick besar (50%) — tekanan jual D-1"
-      ],
+      "signals_negative": [],
       "backtest_stats": {
         "formula": "QUIET_CONTINUATION",
         "win_rate": "49.8%",
@@ -127,6 +125,29 @@
       "pipeline": "position_trading"
     },
     {
+      "ticker": "ASGR",
+      "company": "Astra Graphia Tbk.",
+      "score": 65,
+      "close": 2320.0,
+      "near_52w_pct": 95.1,
+      "wk_rsi": 74.7,
+      "wk_adx": 47.9,
+      "mo_rsi": 85.1,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (95%) + Wk RSI (75) + Wk ADX (48) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (95%) — breakout potential",
+        "Monthly RSI kuat (85)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "AYAM",
       "company": "Janu Putra Sejahtera Tbk.",
       "score": 55,
@@ -152,40 +173,18 @@
       "ticker": "AALI",
       "company": "Astra Agro Lestari Tbk.",
       "score": 55,
-      "close": 9350.0,
-      "near_52w_pct": 92.6,
+      "close": 9250.0,
+      "near_52w_pct": 91.6,
       "wk_rsi": 58.7,
       "wk_adx": 22.1,
-      "mo_rsi": 63.4,
+      "mo_rsi": 62.7,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (59) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (92%) + Wk RSI (59) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (63)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "ASGR",
-      "company": "Astra Graphia Tbk.",
-      "score": 55,
-      "close": 2310.0,
-      "near_52w_pct": 94.7,
-      "wk_rsi": 74.7,
-      "wk_adx": 47.8,
-      "mo_rsi": 84.7,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (95%) + Wk RSI (75) + Wk ADX (48) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (85)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -195,7 +194,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-14 14:33:30 WIB",
+    "generated_at": "2026-12-14 14:54:09 WIB",
     "date": "2026-12-14",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -223,8 +222,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5198,
-    "ihsg_change_pct": 0.07,
+    "ihsg_close": 5202,
+    "ihsg_change_pct": 0.15,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -232,7 +231,7 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 65,
+    "after_liquidity": 66,
     "after_accumulation": 14,
     "after_trend": 3,
     "after_smc": 2,
