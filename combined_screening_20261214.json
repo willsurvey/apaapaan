@@ -85,7 +85,7 @@
         "✅ Pullback ke MA50 (0.1% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "19.14 WIB"
+      "updated_at": "19.34 WIB"
     },
     {
       "rank": 2,
@@ -171,7 +171,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "19.14 WIB"
+      "updated_at": "19.34 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -272,21 +272,21 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "AALI",
-      "company": "Astra Agro Lestari Tbk.",
+      "ticker": "AYAM",
+      "company": "Janu Putra Sejahtera Tbk.",
       "score": 55,
-      "close": 9350.0,
-      "near_52w_pct": 92.6,
-      "wk_rsi": 58.7,
-      "wk_adx": 22.1,
-      "mo_rsi": 63.4,
+      "close": 580.0,
+      "near_52w_pct": 92.8,
+      "wk_rsi": 65.4,
+      "wk_adx": 44.6,
+      "mo_rsi": 74.2,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (59) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (63)",
+        "Near 52W High (93%) + Wk RSI (65) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (74)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -296,7 +296,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-14 19:15:57 WIB",
+    "generated_at": "2026-12-14 19:36:23 WIB",
     "date": "2026-12-14",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
