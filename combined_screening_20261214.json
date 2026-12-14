@@ -84,7 +84,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "16.53 WIB"
+      "updated_at": "17.13 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -146,7 +146,7 @@
       "close": 2320.0,
       "near_52w_pct": 95.1,
       "wk_rsi": 74.7,
-      "wk_adx": 47.9,
+      "wk_adx": 47.8,
       "mo_rsi": 85.1,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
@@ -209,7 +209,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-14 16:54:19 WIB",
+    "generated_at": "2026-12-14 17:14:48 WIB",
     "date": "2026-12-14",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -246,11 +246,11 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 69,
-    "after_accumulation": 15,
-    "after_trend": 4,
+    "after_liquidity": 81,
+    "after_accumulation": 20,
+    "after_trend": 3,
     "after_smc": 2,
-    "after_entry": 1,
+    "after_entry": 2,
     "final": 1
   },
   "config_ara": {
