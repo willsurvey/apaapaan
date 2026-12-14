@@ -30,50 +30,6 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "AYAM",
-      "company": "Janu Putra Sejahtera Tbk.",
-      "score": 55,
-      "close": 580.0,
-      "near_52w_pct": 92.8,
-      "wk_rsi": 65.4,
-      "wk_adx": 44.6,
-      "mo_rsi": 74.2,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (65) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (74)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "DEWI",
-      "company": "Dewi Shri Farmindo Tbk.",
-      "score": 55,
-      "close": 266.0,
-      "near_52w_pct": 93.7,
-      "wk_rsi": 73.4,
-      "wk_adx": 40.5,
-      "mo_rsi": 75.4,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (94%) + Wk RSI (73) + Wk ADX (40) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (75)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
       "ticker": "AALI",
       "company": "Astra Agro Lestari Tbk.",
       "score": 55,
@@ -96,13 +52,35 @@
       "pipeline": "position_trading"
     },
     {
+      "ticker": "AYAM",
+      "company": "Janu Putra Sejahtera Tbk.",
+      "score": 55,
+      "close": 580.0,
+      "near_52w_pct": 92.8,
+      "wk_rsi": 65.4,
+      "wk_adx": 44.6,
+      "mo_rsi": 74.2,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (93%) + Wk RSI (65) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (74)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "ASGR",
       "company": "Astra Graphia Tbk.",
       "score": 55,
       "close": 2270.0,
       "near_52w_pct": 93.0,
       "wk_rsi": 74.7,
-      "wk_adx": 47.8,
+      "wk_adx": 47.9,
       "mo_rsi": 83.1,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
@@ -116,11 +94,33 @@
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
+    },
+    {
+      "ticker": "BSSR",
+      "company": "Baramulti Suksessarana Tbk.",
+      "score": 55,
+      "close": 4940.0,
+      "near_52w_pct": 93.6,
+      "wk_rsi": 59.1,
+      "wk_adx": 46.5,
+      "mo_rsi": 84.2,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (94%) + Wk RSI (59) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (84)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
     }
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-14 08:15:00 WIB",
+    "generated_at": "2026-12-14 08:32:04 WIB",
     "date": "2026-12-14",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
