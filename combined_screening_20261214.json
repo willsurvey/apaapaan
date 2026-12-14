@@ -4,109 +4,37 @@
   "bsjp_beli_sore_jual_pagi": [],
   "bpjs_beli_pagi_jual_sore": [
     {
-      "ticker": "AMMN",
-      "company": "Amman Mineral Internasional Tbk.",
-      "type": "WATCHLIST_BPJS",
-      "formula": "QUIET_CONTINUATION",
-      "score": 50,
-      "market_data": {
-        "close": 3750.0,
-        "change_pct": 2.47,
-        "value_today": 47673408000,
-        "net_foreign": -20439466000
-      },
-      "d1_features": {
-        "body_pct": 1.35,
-        "close_pos_pct": 70.0,
-        "vol_ratio": 0.3,
-        "change_pct": 2.74,
-        "range_pct": 2.67,
-        "upper_wick": 30.0,
-        "above_ma20": true,
-        "above_ma50": true,
-        "above_ma200": false,
-        "atr_pct": 4.23
-      },
-      "trading_plan": {
-        "strategy": "Beli di pagi hari (09:00-09:30), jual sore (14:30-15:30)",
-        "entry_range": "3,670 – 3,820",
-        "entry_note": "JANGAN beli langsung. Konfirmasi dulu kriteria pagi hari.",
-        "stop_loss": 3510,
-        "stop_note": "Cut loss jika turun di bawah 3,510 (1 ATR dari entry)",
-        "target_modest": 3820,
-        "target_moderate": 3900,
-        "exit_strategy": "Jual di sesi sore (14:30-15:30 WIB) tanpa menunggu close"
-      },
-      "morning_confirmation_criteria": [
-        "⚠️ WAJIB: Utamakan jika terjadi Gap Down > 3% saat open untuk risk/reward terbaik",
-        "✅ Skenario Gap Down >3% memiliki Profit Factor 6.78x & Win Rate 44.5%",
-        "✅ Volume 15 menit pertama normal/stabil di atas rata-rata",
-        "❌ JANGAN BELI jika Gap Up > 3% (euforia rawan bull trap, PF hanya 0.3x)",
-        "❌ JANGAN BELI jika langsung longsor drastis tanpa rebound dari low"
-      ],
-      "timing_guide": "Pantau 09:00-09:10. Beli jika terjadi gap down > 3% lalu ada rebound volume stabil. Target jual: sesi sore 14:30-15:30 WIB.",
-      "universe_context": {
-        "in_mover_types": [
-          "MOVER_TYPE_TOP_VALUE",
-          "GURU_78_Daily Net Fo",
-          "SCREENER_TOP_VALUE"
-        ],
-        "from_gainer": false,
-        "from_screener": false
-      },
-      "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+1.4%), volume mati (0.30x MA20), close tengah (70%). WR historis: 49.8% (n=1.371)",
-        "Di atas MA20 — support jangka pendek",
-        "Di atas MA50 — tren menengah masih ok",
-        "Range D-1 kecil (2.7%) — noise rendah besok"
-      ],
-      "signals_negative": [
-        "Asing jual bersih besar — hati-hati gap down"
-      ],
-      "backtest_stats": {
-        "formula": "QUIET_CONTINUATION",
-        "win_rate": "49.8%",
-        "sample_size": "n=1.371",
-        "profit_factor": "1.04x",
-        "total_backtest": "789.792 hari trading IHSG (956 saham)",
-        "gap_down_sweet_spot": "Gap Down >2%: WR 30.2%, upside +3.75%, DD -0.88%",
-        "gap_up_danger": "Gap Up >5%: WR 11.8%, DD -6.67% — HINDARI"
-      },
-      "disclaimer": "⚠️ INI WATCHLIST, BUKAN SINYAL BELI. Formula QUIET_CONTINUATION dari backtest forward-looking 789.792 hari trading IHSG. WAJIB konfirmasi real-time pagi hari (lihat morning_confirmation_criteria). Tanpa konfirmasi, JANGAN eksekusi.",
-      "rank": 1
-    },
-    {
-      "ticker": "MBMA",
-      "company": "Merdeka Battery Materials Tbk.",
+      "ticker": "TLKM",
+      "company": "PT Telkom Indonesia (Persero) Tbk",
       "type": "WATCHLIST_BPJS",
       "formula": "QUIET_CONTINUATION",
       "score": 45,
       "market_data": {
-        "close": 394.0,
-        "change_pct": 1.54,
-        "value_today": 16570293200,
-        "net_foreign": 771696200
+        "close": 2130.0,
+        "change_pct": 2.39,
+        "value_today": 101580109000,
+        "net_foreign": 26080486000
       },
       "d1_features": {
-        "body_pct": 1.03,
-        "close_pos_pct": 50.0,
-        "vol_ratio": 0.22,
-        "change_pct": 1.03,
-        "range_pct": 4.06,
-        "upper_wick": 50.0,
+        "body_pct": 1.91,
+        "close_pos_pct": 57.1,
+        "vol_ratio": 0.32,
+        "change_pct": 1.91,
+        "range_pct": 3.29,
+        "upper_wick": 42.9,
         "above_ma20": true,
         "above_ma50": true,
         "above_ma200": false,
-        "atr_pct": 5.29
+        "atr_pct": 2.87
       },
       "trading_plan": {
         "strategy": "Beli di pagi hari (09:00-09:30), jual sore (14:30-15:30)",
-        "entry_range": "384 – 402",
+        "entry_range": "2,100 – 2,170",
         "entry_note": "JANGAN beli langsung. Konfirmasi dulu kriteria pagi hari.",
-        "stop_loss": 364,
-        "stop_note": "Cut loss jika turun di bawah 364 (1 ATR dari entry)",
-        "target_modest": 402,
-        "target_moderate": 410,
+        "stop_loss": 2040,
+        "stop_note": "Cut loss jika turun di bawah 2,040 (1 ATR dari entry)",
+        "target_modest": 2170,
+        "target_moderate": 2220,
         "exit_strategy": "Jual di sesi sore (14:30-15:30 WIB) tanpa menunggu close"
       },
       "morning_confirmation_criteria": [
@@ -129,13 +57,13 @@
         "from_screener": false
       },
       "signals_positive": [
-        "Formula: Quiet Continuation — D-1 hijau tipis (+1.0%), volume mati (0.22x MA20), close tengah (50%). WR historis: 49.8% (n=1.371)",
+        "Formula: Quiet Continuation — D-1 hijau tipis (+1.9%), volume mati (0.32x MA20), close tengah (57%). WR historis: 49.8% (n=1.371)",
         "Di atas MA20 — support jangka pendek",
         "Di atas MA50 — tren menengah masih ok",
-        "Asing beli bersih hari ini (Rp 0.8B)"
+        "Asing beli bersih hari ini (Rp 26.1B)"
       ],
       "signals_negative": [
-        "Upper wick besar (50%) — tekanan jual D-1"
+        "Upper wick besar (43%) — tekanan jual D-1"
       ],
       "backtest_stats": {
         "formula": "QUIET_CONTINUATION",
@@ -147,7 +75,7 @@
         "gap_up_danger": "Gap Up >5%: WR 11.8%, DD -6.67% — HINDARI"
       },
       "disclaimer": "⚠️ INI WATCHLIST, BUKAN SINYAL BELI. Formula QUIET_CONTINUATION dari backtest forward-looking 789.792 hari trading IHSG. WAJIB konfirmasi real-time pagi hari (lihat morning_confirmation_criteria). Tanpa konfirmasi, JANGAN eksekusi.",
-      "rank": 2
+      "rank": 1
     }
   ],
   "swing_trading": [],
@@ -157,19 +85,19 @@
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
       "score": 65,
-      "close": 1065.0,
-      "near_52w_pct": 96.8,
+      "close": 1060.0,
+      "near_52w_pct": 96.4,
       "wk_rsi": 57.1,
       "wk_adx": 46.2,
-      "mo_rsi": 84.5,
+      "mo_rsi": 84.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (57) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
-        "Monthly RSI kuat (85)",
+        "Near 52W High (96%) + Wk RSI (57) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
+        "Monthly RSI kuat (84)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -180,17 +108,17 @@
       "ticker": "AYAM",
       "company": "Janu Putra Sejahtera Tbk.",
       "score": 55,
-      "close": 580.0,
-      "near_52w_pct": 92.8,
+      "close": 570.0,
+      "near_52w_pct": 91.2,
       "wk_rsi": 65.4,
       "wk_adx": 44.6,
-      "mo_rsi": 74.2,
+      "mo_rsi": 73.9,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (65) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (91%) + Wk RSI (65) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (74)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -202,18 +130,18 @@
       "ticker": "AALI",
       "company": "Astra Agro Lestari Tbk.",
       "score": 55,
-      "close": 9250.0,
-      "near_52w_pct": 91.6,
+      "close": 9200.0,
+      "near_52w_pct": 91.1,
       "wk_rsi": 58.7,
       "wk_adx": 22.1,
-      "mo_rsi": 62.7,
+      "mo_rsi": 62.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (92%) + Wk RSI (59) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (63)",
+        "Near 52W High (91%) + Wk RSI (59) + Wk ADX (22) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (62)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -224,11 +152,11 @@
       "ticker": "ASGR",
       "company": "Astra Graphia Tbk.",
       "score": 55,
-      "close": 2290.0,
-      "near_52w_pct": 93.9,
+      "close": 2300.0,
+      "near_52w_pct": 94.3,
       "wk_rsi": 74.7,
-      "wk_adx": 47.9,
-      "mo_rsi": 83.9,
+      "wk_adx": 47.8,
+      "mo_rsi": 84.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
@@ -243,33 +171,31 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "BDMN",
-      "company": "Bank Danamon Indonesia Tbk.",
+      "ticker": "BSSR",
+      "company": "Baramulti Suksessarana Tbk.",
       "score": 55,
-      "close": 4830.0,
-      "near_52w_pct": 95.2,
-      "wk_rsi": 55.7,
-      "wk_adx": 29.3,
-      "mo_rsi": 72.6,
-      "wk_obv_above_ma": false,
+      "close": 4960.0,
+      "near_52w_pct": 94.0,
+      "wk_rsi": 59.1,
+      "wk_adx": 46.5,
+      "mo_rsi": 84.3,
+      "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (95%) + Wk RSI (56) + Wk ADX (29) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (95%) — breakout potential",
-        "Monthly RSI kuat (73)",
+        "Near 52W High (94%) + Wk RSI (59) + Wk ADX (46) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (84)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
-      "signals_negative": [
-        "Weekly OBV di bawah MA20"
-      ],
+      "signals_negative": [],
       "pipeline": "position_trading"
     }
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-14 10:13:31 WIB",
+    "generated_at": "2026-12-14 10:32:48 WIB",
     "date": "2026-12-14",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -279,7 +205,7 @@
     "intraday_count": 0,
     "ara_count": 0,
     "bsjp_count": 0,
-    "bpjs_count": 2,
+    "bpjs_count": 1,
     "swing_count": 0,
     "trend_count": 0,
     "position_count": 5,
@@ -297,8 +223,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5204,
-    "ihsg_change_pct": 0.2,
+    "ihsg_close": 5188,
+    "ihsg_change_pct": -0.11,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -306,11 +232,11 @@
   },
   "screening_summary": {
     "universe": 960,
-    "after_liquidity": 50,
-    "after_accumulation": 10,
+    "after_liquidity": 55,
+    "after_accumulation": 12,
     "after_trend": 2,
-    "after_smc": 1,
-    "after_entry": 1,
+    "after_smc": 2,
+    "after_entry": 0,
     "final": 0
   },
   "config_ara": {
