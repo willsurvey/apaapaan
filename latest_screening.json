@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-14 23:15:30 WIB",
+  "generated_at": "2026-12-14 23:33:55 WIB",
   "date": "2026-12-14",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -16,7 +16,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 960,
+    "universe": 954,
     "after_liquidity": 81,
     "after_accumulation": 28,
     "after_trend": 5,
@@ -128,7 +128,7 @@
         "✅ Pullback ke MA50 (0.1% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "23.14 WIB"
+      "updated_at": "23.33 WIB"
     },
     {
       "rank": 2,
@@ -214,7 +214,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "23.14 WIB"
+      "updated_at": "23.33 WIB"
     }
   ]
 }
