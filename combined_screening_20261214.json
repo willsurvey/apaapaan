@@ -161,7 +161,7 @@
       "close": 2330.0,
       "near_52w_pct": 95.5,
       "wk_rsi": 74.7,
-      "wk_adx": 47.9,
+      "wk_adx": 47.8,
       "mo_rsi": 85.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
@@ -269,7 +269,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-14 13:14:16 WIB",
+    "generated_at": "2026-12-14 13:34:12 WIB",
     "date": "2026-12-14",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
