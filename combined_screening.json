@@ -35,8 +35,8 @@
         }
       },
       "trend": {
-        "ma50": 1456.0,
-        "gap_from_ma50_pct": 8.49,
+        "ma50": 1459.0,
+        "gap_from_ma50_pct": 7.58,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -88,7 +88,7 @@
         "✅ Harga di zona Order Block aktif"
       ],
       "warnings": [],
-      "updated_at": "04.35 WIB"
+      "updated_at": "04.53 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -101,8 +101,8 @@
       "ticker": "ASGR",
       "company": "Astra Graphia Tbk.",
       "score": 70,
-      "close": 2320.0,
-      "near_52w_pct": 95.1,
+      "close": 2350.0,
+      "near_52w_pct": 96.3,
       "wk_rsi": 78.8,
       "wk_adx": 47.7,
       "mo_rsi": 85.4,
@@ -111,8 +111,8 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (95%) + Wk RSI (79) + Wk ADX (48) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (95%) — breakout potential",
+        "Near 52W High (96%) + Wk RSI (79) + Wk ADX (48) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
         "Monthly RSI kuat (85)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
@@ -122,57 +122,11 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "POLA",
-      "company": "Pool Advista Finance Tbk.",
-      "score": 65,
-      "close": 141.0,
-      "near_52w_pct": 96.6,
-      "wk_rsi": 69.4,
-      "wk_adx": 46.6,
-      "mo_rsi": 70.0,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (69) + Wk ADX (47) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
-        "Monthly RSI kuat (70)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "ULTJ",
-      "company": "Ultra Jaya Milk Industry & Trading Company Tbk.",
-      "score": 65,
-      "close": 1990.0,
-      "near_52w_pct": 95.4,
-      "wk_rsi": 78.8,
-      "wk_adx": 29.7,
-      "mo_rsi": 71.3,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (95%) + Wk RSI (79) + Wk ADX (30) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (95%) — breakout potential",
-        "Monthly RSI kuat (71)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
       "score": 65,
-      "close": 1065.0,
-      "near_52w_pct": 96.8,
+      "close": 1055.0,
+      "near_52w_pct": 95.9,
       "wk_rsi": 55.8,
       "wk_adx": 45.3,
       "mo_rsi": 83.1,
@@ -181,8 +135,8 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (56) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
+        "Near 52W High (96%) + Wk RSI (56) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
         "Monthly RSI kuat (83)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -194,8 +148,8 @@
       "ticker": "CFIN",
       "company": "Clipan Finance Indonesia Tbk.",
       "score": 65,
-      "close": 332.0,
-      "near_52w_pct": 97.4,
+      "close": 346.0,
+      "near_52w_pct": 100.0,
       "wk_rsi": 55.7,
       "wk_adx": 23.0,
       "mo_rsi": 78.7,
@@ -204,9 +158,54 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (56) + Wk ADX (23) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
+        "Near 52W High (100%) + Wk RSI (56) + Wk ADX (23) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (100%) — breakout potential",
         "Monthly RSI kuat (79)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
+      "ticker": "AALI",
+      "company": "Astra Agro Lestari Tbk.",
+      "score": 60,
+      "close": 9375.0,
+      "near_52w_pct": 92.8,
+      "wk_rsi": 58.9,
+      "wk_adx": 21.2,
+      "mo_rsi": 63.5,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (93%) + Wk RSI (59) + Wk ADX (21) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (63)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish",
+        "Asing beli bersih (Rp 0.8B)"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
+      "ticker": "POLA",
+      "company": "Pool Advista Finance Tbk.",
+      "score": 55,
+      "close": 137.0,
+      "near_52w_pct": 93.8,
+      "wk_rsi": 69.4,
+      "wk_adx": 46.6,
+      "mo_rsi": 70.0,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (94%) + Wk RSI (69) + Wk ADX (47) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (70)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -216,7 +215,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-16 04:36:53 WIB",
+    "generated_at": "2026-12-16 04:54:17 WIB",
     "date": "2026-12-16",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
