@@ -1,6 +1,6 @@
 {
   "status": "no_signal",
-  "generated_at": "2026-12-15 08:31:01 WIB",
+  "generated_at": "2026-12-15 08:52:06 WIB",
   "date": "2026-12-15",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -16,7 +16,7 @@
     "warning": "⚠️ IHSG turun -2.2% kemarin. Trading dengan sangat hati-hati."
   },
   "screening_summary": {
-    "universe": 935,
+    "universe": 938,
     "after_liquidity": 0,
     "after_accumulation": 0,
     "after_trend": 0,
