@@ -88,7 +88,7 @@
         "✅ Harga di zona Order Block aktif"
       ],
       "warnings": [],
-      "updated_at": "03.13 WIB"
+      "updated_at": "03.34 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -104,7 +104,7 @@
       "close": 2320.0,
       "near_52w_pct": 95.1,
       "wk_rsi": 78.8,
-      "wk_adx": 47.7,
+      "wk_adx": 47.8,
       "mo_rsi": 85.4,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
@@ -216,7 +216,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-16 03:14:43 WIB",
+    "generated_at": "2026-12-16 03:35:27 WIB",
     "date": "2026-12-16",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
