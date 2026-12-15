@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-15 06:54:18 WIB",
+  "generated_at": "2026-12-15 07:15:05 WIB",
   "date": "2026-12-15",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -20,8 +20,8 @@
     "after_liquidity": 81,
     "after_accumulation": 28,
     "after_trend": 5,
-    "after_smc": 4,
-    "after_entry": 3,
+    "after_smc": 3,
+    "after_entry": 2,
     "final": 2
   },
   "config": {
@@ -85,7 +85,7 @@
         "ob_zone": "1470 - 1485",
         "fvg_zone": null,
         "strong_low": 1520.0,
-        "weak_high": 1605.0
+        "weak_high": 1590.0
       },
       "entry_plan": {
         "whipsaw_risk": "HIGH",
@@ -109,11 +109,11 @@
         "sl_note": "Cut loss disarankan menggunakan Closing Basis (akhir sesi/harian) untuk menghindari sapuan ekor candle (whipsaw) di pagi hari.",
         "tp1": 1520,
         "tp1_note": "PDH / Target psikologis intraday",
-        "tp2": 1605,
+        "tp2": 1590,
         "tp2_note": "Weak High / Supply Zone 1H",
-        "tp3": 1655,
+        "tp3": 1640,
         "tp3_note": "RR minimum 1:2.0",
-        "rr_ratio": "1:7.5",
+        "rr_ratio": "1:6.8",
         "risk_pct": 2,
         "risk_note": "Max 2% dari total portofolio"
       },
@@ -128,7 +128,7 @@
         "✅ Pullback ke MA50 (0.1% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "06.53 WIB"
+      "updated_at": "07.14 WIB"
     },
     {
       "rank": 2,
@@ -171,8 +171,8 @@
         "internal_structure": "NONE",
         "swing_trend_bias": "BEARISH",
         "ob_zone": null,
-        "fvg_zone": "2650 - 2720",
-        "strong_low": 2500.0,
+        "fvg_zone": "2770 - 2850",
+        "strong_low": 2610.0,
         "weak_high": 2680.0
       },
       "entry_plan": {
@@ -214,7 +214,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "06.53 WIB"
+      "updated_at": "07.14 WIB"
     }
   ]
 }
