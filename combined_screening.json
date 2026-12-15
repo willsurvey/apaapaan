@@ -85,7 +85,7 @@
         "✅ Pullback ke MA50 (0.1% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "07.14 WIB"
+      "updated_at": "07.34 WIB"
     },
     {
       "rank": 2,
@@ -171,7 +171,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "07.14 WIB"
+      "updated_at": "07.34 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -297,7 +297,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-15 07:15:05 WIB",
+    "generated_at": "2026-12-15 07:36:28 WIB",
     "date": "2026-12-15",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
