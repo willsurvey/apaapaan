@@ -8,8 +8,8 @@
   "position_trading": [],
   "meta": {
     "status": "no_signal",
-    "generated_at": "2026-12-17 23:41:51 WIB",
-    "date": "2026-12-17",
+    "generated_at": "2026-12-18 00:02:07 WIB",
+    "date": "2026-12-18",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
     "pipeline_version": "v7.0",
@@ -36,8 +36,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5061,
-    "ihsg_change_pct": -0.29,
+    "ihsg_close": 5076,
+    "ihsg_change_pct": -0.87,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": false,
