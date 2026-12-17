@@ -1,6 +1,6 @@
 {
   "status": "no_signal",
-  "generated_at": "2026-12-17 16:02:28 WIB",
+  "generated_at": "2026-12-17 16:21:54 WIB",
   "date": "2026-12-17",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -8,8 +8,8 @@
   "mode_warning": null,
   "total_saham": 0,
   "market_context": {
-    "ihsg_close": 5074,
-    "ihsg_change_pct": -0.03,
+    "ihsg_close": 5061,
+    "ihsg_change_pct": -0.29,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": false,
