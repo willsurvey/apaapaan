@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-18 18:34:47 WIB",
+  "generated_at": "2026-12-18 18:54:47 WIB",
   "date": "2026-12-18",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -50,7 +50,7 @@
       "mode": "FULL_STOCKBIT",
       "universe_sources": [
         "SCREENER_VOLUME_EXPLOSION",
-        "GURU_72_IHSG Short-t",
+        "GURU_92_Big Accumula",
         "SCREENER_TOP_VALUE"
       ],
       "market_data": {
@@ -129,7 +129,7 @@
         "✅ Swing Structure: BULLISH"
       ],
       "warnings": [],
-      "updated_at": "18.32 WIB"
+      "updated_at": "18.53 WIB"
     }
   ]
 }
