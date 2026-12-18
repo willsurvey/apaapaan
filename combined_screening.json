@@ -16,8 +16,8 @@
       "market_data": {
         "close": 320,
         "change_pct": 3.23,
-        "value_today": 18470469000,
-        "frequency_today": 3537,
+        "value_today": 18525925000,
+        "frequency_today": 3569,
         "iep": 320,
         "iep_change_pct": 0
       },
@@ -37,7 +37,7 @@
       },
       "trend": {
         "ma50": 288.0,
-        "gap_from_ma50_pct": 9.57,
+        "gap_from_ma50_pct": 10.93,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -88,7 +88,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "16.13 WIB"
+      "updated_at": "16.33 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -97,6 +97,29 @@
   "swing_trading": [],
   "trend_following": [],
   "position_trading": [
+    {
+      "ticker": "DEWI",
+      "company": "Dewi Shri Farmindo Tbk.",
+      "score": 65,
+      "close": 294.0,
+      "near_52w_pct": 95.5,
+      "wk_rsi": 75.6,
+      "wk_adx": 42.0,
+      "mo_rsi": 77.6,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (95%) + Wk RSI (76) + Wk ADX (42) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (95%) — breakout potential",
+        "Monthly RSI kuat (78)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
     {
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
@@ -167,43 +190,21 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "INTP",
-      "company": "Indocement Tunggal Prakarsa Tbk.",
+      "ticker": "AYAM",
+      "company": "Janu Putra Sejahtera Tbk.",
       "score": 55,
-      "close": 6075.0,
-      "near_52w_pct": 89.8,
-      "wk_rsi": 70.7,
-      "wk_adx": 20.7,
-      "mo_rsi": 52.6,
+      "close": 555.0,
+      "near_52w_pct": 88.8,
+      "wk_rsi": 62.3,
+      "wk_adx": 45.1,
+      "mo_rsi": 73.4,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (90%) + Wk RSI (71) + Wk ADX (21) — WR 38.7% (hit +20%, 60 hari)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 0.3B)"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "DEWI",
-      "company": "Dewi Shri Farmindo Tbk.",
-      "score": 55,
-      "close": 292.0,
-      "near_52w_pct": 94.8,
-      "wk_rsi": 75.4,
-      "wk_adx": 42.0,
-      "mo_rsi": 77.5,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (95%) + Wk RSI (75) + Wk ADX (42) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (77)",
+        "Near 52W High (89%) + Wk RSI (62) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (73)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -213,7 +214,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-18 16:14:36 WIB",
+    "generated_at": "2026-12-18 16:35:08 WIB",
     "date": "2026-12-18",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -241,8 +242,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5156,
-    "ihsg_change_pct": 1.89,
+    "ihsg_close": 5191,
+    "ihsg_change_pct": 2.57,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
