@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "generated_at": "2026-12-21 23:53:31 WIB",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22 00:15:07 WIB",
+  "date": "2026-12-22",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
   "session_warning": null,
@@ -9,7 +9,7 @@
   "total_saham": 1,
   "market_context": {
     "ihsg_close": 5191,
-    "ihsg_change_pct": 0.01,
+    "ihsg_change_pct": 2.57,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -20,7 +20,7 @@
     "after_liquidity": 67,
     "after_accumulation": 28,
     "after_trend": 3,
-    "after_smc": 2,
+    "after_smc": 1,
     "after_entry": 1,
     "final": 1
   },
@@ -79,8 +79,8 @@
         }
       },
       "trend": {
-        "ma50": 24201.0,
-        "gap_from_ma50_pct": 5.57,
+        "ma50": 24168.0,
+        "gap_from_ma50_pct": 0.44,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -129,10 +129,11 @@
         "✅ Broker Signal: Big Acc",
         "✅ Net Foreign Buy hari ini: Rp19.4B",
         "✅ Harga di zona Order Block aktif",
-        "✅ Swing Structure: BULLISH"
+        "✅ Swing Structure: BULLISH",
+        "✅ Pullback ke MA50 (0.4% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "23.52 WIB"
+      "updated_at": "00.13 WIB"
     }
   ]
 }
