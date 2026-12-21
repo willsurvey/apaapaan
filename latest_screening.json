@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-21 21:35:13 WIB",
+  "generated_at": "2026-12-21 21:56:03 WIB",
   "date": "2026-12-21",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -16,7 +16,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 962,
+    "universe": 949,
     "after_liquidity": 67,
     "after_accumulation": 28,
     "after_trend": 3,
@@ -132,7 +132,7 @@
         "✅ Swing Structure: BULLISH"
       ],
       "warnings": [],
-      "updated_at": "21.33 WIB"
+      "updated_at": "21.54 WIB"
     }
   ]
 }
