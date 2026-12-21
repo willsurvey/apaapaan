@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-22 03:53:41 WIB",
+  "generated_at": "2026-12-22 04:16:40 WIB",
   "date": "2026-12-22",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -16,7 +16,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 951,
+    "universe": 962,
     "after_liquidity": 67,
     "after_accumulation": 28,
     "after_trend": 3,
@@ -133,7 +133,7 @@
         "✅ Pullback ke MA50 (0.4% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "03.52 WIB"
+      "updated_at": "04.15 WIB"
     }
   ]
 }
