@@ -36,8 +36,8 @@
         }
       },
       "trend": {
-        "ma50": 24168.0,
-        "gap_from_ma50_pct": 0.44,
+        "ma50": 24201.0,
+        "gap_from_ma50_pct": 5.57,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -86,35 +86,233 @@
         "✅ Broker Signal: Big Acc",
         "✅ Net Foreign Buy hari ini: Rp19.4B",
         "✅ Harga di zona Order Block aktif",
-        "✅ Swing Structure: BULLISH",
-        "✅ Pullback ke MA50 (0.4% di atas MA50)"
+        "✅ Swing Structure: BULLISH"
       ],
       "warnings": [],
-      "updated_at": "04.35 WIB"
+      "updated_at": "04.54 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
-  "bsjp_beli_sore_jual_pagi": [],
+  "bsjp_beli_sore_jual_pagi": [
+    {
+      "ticker": "PICO",
+      "company": "Pelangi Indah Canindo Tbk",
+      "tier": "A",
+      "score": 105,
+      "market_data": {
+        "close": 164.0,
+        "change_pct": 19.71,
+        "value_today": 12749007300,
+        "net_foreign": 69100,
+        "iep": 0,
+        "iep_change_pct": 0
+      },
+      "bsjp_features": {
+        "vol_ratio20": 5.58,
+        "body_pct": 21.48,
+        "close_pos_pct": 93.5,
+        "above_ma20": true,
+        "above_ma50": true,
+        "above_ma200": true,
+        "atr_pct": 8.71
+      },
+      "entry_plan": {
+        "strategy": "Beli di sesi akhir (14:30-15:45 WIB)",
+        "entry_range": "162 – 164",
+        "entry_note": "Limit order di harga saat ini atau sedikit di bawahnya",
+        "stop_loss": 134,
+        "stop_note": "Jika gap down besok, cut di bawah low hari ini",
+        "target_pct": "+2% s/d +8% di pagi hari",
+        "exit_strategy": "Jual di pre-opening (08:45-08:55) atau awal sesi pagi"
+      },
+      "universe_context": {
+        "in_mover_types": [
+          "MOVER_TYPE_TOP_VOLUME",
+          "MOVER_TYPE_TOP_VALUE",
+          "MOVER_TYPE_TOP_GAINER",
+          "SCREENER_VOLUME_EXPLOSION",
+          "GURU_94_Bandar Bulli",
+          "SCREENER_TOP_VALUE"
+        ],
+        "from_gainer": true,
+        "from_screener": true,
+        "from_top_value": true
+      },
+      "signals_positive": [
+        "Volume spike kuat 5.6x MA20",
+        "Candle hijau sangat kuat (21.5%)",
+        "Tutup dekat puncak (94%)",
+        "Uptrend penuh: di atas MA20, MA50, MA200",
+        "MA20 sedang naik — tren menguat",
+        "Asing beli bersih hari ini (Rp 0.0B)",
+        "Masuk screener volume explosion Stockbit",
+        "Saham naik signifikan hari ini (momentum)",
+        "Hari Selasa — win rate BSJP historis tertinggi"
+      ],
+      "signals_negative": [],
+      "win_probability": "~64% berdasarkan backtest 3.330 kejadian historis",
+      "disclaimer": "Tier A BSJP. Strategi hold overnight — ada risiko gap down. Selalu gunakan stop loss. Pastikan Anda bisa monitor pre-opening besok.",
+      "rank": 1
+    }
+  ],
   "bpjs_beli_pagi_jual_sore": [],
-  "swing_trading": [],
+  "swing_trading": [
+    {
+      "ticker": "ACES",
+      "company": "Aspirasi Hidup Indonesia Tbk",
+      "type": "WATCHLIST_SWING",
+      "score": 75,
+      "market_data": {
+        "close": 380.0,
+        "value_today": 7996107600,
+        "net_foreign": 2165257200
+      },
+      "technical": {
+        "stage2": true,
+        "ma50_slope": "+2.2%/10d",
+        "dist_ma20": "+5.0%",
+        "squeeze": "41%",
+        "vol_ratio": "142%",
+        "rsi": 65.6,
+        "atr_pct": "2.3%",
+        "dist_52w_high": "-2.2%",
+        "ma20": 361.8,
+        "ma50": 347.44,
+        "ma200": 343.7
+      },
+      "trading_plan": {
+        "strategy": "Beli sekarang, hold max 20 hari",
+        "entry": 380,
+        "target": 418,
+        "target_pct": "+10%",
+        "stop_loss": 358,
+        "stop_loss_pct": "-6%",
+        "max_hold_days": 20,
+        "exit_rule": "Jual jika sentuh 418 (+10%), ATAU cut loss di 358 (-6%), ATAU jual di hari ke-20.",
+        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
+      },
+      "signals_positive": [
+        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +2.2%/10d",
+        "Posisi ideal: +5.0% di atas MA20",
+        "Squeeze moderat (41%)",
+        "Di atas MA200 — tren primer bullish",
+        "ATR rendah (2.3%)",
+        "Dekat 52w high (-2.2%)",
+        "Asing beli bersih (Rp 2.2B)"
+      ],
+      "signals_negative": [
+        "Volume belum kering (142%)",
+        "RSI overbought (66)"
+      ],
+      "backtest_stats": {
+        "golden_setup_pf": "1.60x",
+        "golden_setup_ev": "+2.14%",
+        "golden_setup_wr": "48.8%",
+        "golden_setup_dd": "-5.5%",
+        "total_backtest": "467.390 hari (956 saham IHSG)",
+        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
+      },
+      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
+      "rank": 1
+    },
+    {
+      "ticker": "IDEA",
+      "company": "Idea Indonesia Akademi Tbk.",
+      "type": "WATCHLIST_SWING",
+      "score": 50,
+      "market_data": {
+        "close": 496.0,
+        "value_today": 3684881000,
+        "net_foreign": 100637400
+      },
+      "technical": {
+        "stage2": true,
+        "ma50_slope": "+35.2%/10d",
+        "dist_ma20": "+28.7%",
+        "squeeze": "50%",
+        "vol_ratio": "103%",
+        "rsi": 65.7,
+        "atr_pct": "11.7%",
+        "dist_52w_high": "-8.2%",
+        "ma20": 385.4,
+        "ma50": 274.38,
+        "ma200": 129.47
+      },
+      "trading_plan": {
+        "strategy": "Beli sekarang, hold max 20 hari",
+        "entry": 496,
+        "target": 545,
+        "target_pct": "+10%",
+        "stop_loss": 466,
+        "stop_loss_pct": "-6%",
+        "max_hold_days": 20,
+        "exit_rule": "Jual jika sentuh 545 (+10%), ATAU cut loss di 466 (-6%), ATAU jual di hari ke-20.",
+        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
+      },
+      "signals_positive": [
+        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +35.2%/10d",
+        "Squeeze moderat (50%)",
+        "Di atas MA200 — tren primer bullish",
+        "Dekat 52w high (-8.2%)",
+        "Asing beli bersih (Rp 0.1B)"
+      ],
+      "signals_negative": [
+        "Overextended (+28.7% di atas MA20)",
+        "Volume belum kering (103%)",
+        "RSI overbought (66)"
+      ],
+      "backtest_stats": {
+        "golden_setup_pf": "1.60x",
+        "golden_setup_ev": "+2.14%",
+        "golden_setup_wr": "48.8%",
+        "golden_setup_dd": "-5.5%",
+        "total_backtest": "467.390 hari (956 saham IHSG)",
+        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
+      },
+      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
+      "rank": 2
+    }
+  ],
   "trend_following": [],
   "position_trading": [
     {
+      "ticker": "BSSR",
+      "company": "Baramulti Suksessarana Tbk.",
+      "score": 65,
+      "close": 5075.0,
+      "near_52w_pct": 96.2,
+      "wk_rsi": 61.1,
+      "wk_adx": 43.2,
+      "mo_rsi": 84.9,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (96%) + Wk RSI (61) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
+        "Monthly RSI kuat (85)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "DEWI",
       "company": "Dewi Shri Farmindo Tbk.",
-      "score": 65,
-      "close": 294.0,
-      "near_52w_pct": 95.5,
-      "wk_rsi": 75.6,
-      "wk_adx": 42.0,
+      "score": 55,
+      "close": 292.0,
+      "near_52w_pct": 94.8,
+      "wk_rsi": 72.3,
+      "wk_adx": 43.5,
       "mo_rsi": 77.5,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (95%) + Wk RSI (76) + Wk ADX (42) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (95%) — breakout potential",
+        "Near 52W High (95%) + Wk RSI (72) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (77)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -125,70 +323,25 @@
     {
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
-      "score": 65,
-      "close": 1055.0,
-      "near_52w_pct": 95.9,
-      "wk_rsi": 55.8,
-      "wk_adx": 45.3,
+      "score": 55,
+      "close": 1060.0,
+      "near_52w_pct": 96.4,
+      "wk_rsi": 56.8,
+      "wk_adx": 44.4,
       "mo_rsi": 84.3,
-      "wk_obv_above_ma": true,
+      "wk_obv_above_ma": false,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (96%) + Wk RSI (56) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (96%) + Wk RSI (57) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
         "Sangat dekat ATH (96%) — breakout potential",
         "Monthly RSI kuat (84)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "BSSR",
-      "company": "Baramulti Suksessarana Tbk.",
-      "score": 65,
-      "close": 5075.0,
-      "near_52w_pct": 96.2,
-      "wk_rsi": 61.6,
-      "wk_adx": 44.8,
-      "mo_rsi": 84.9,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (96%) + Wk RSI (62) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (96%) — breakout potential",
-        "Monthly RSI kuat (85)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
+      "signals_negative": [
+        "Weekly OBV di bawah MA20"
       ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "POLA",
-      "company": "Pool Advista Finance Tbk.",
-      "score": 65,
-      "close": 142.0,
-      "near_52w_pct": 97.3,
-      "wk_rsi": 70.4,
-      "wk_adx": 46.6,
-      "mo_rsi": 70.7,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (70) + Wk ADX (47) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
-        "Monthly RSI kuat (71)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
       "pipeline": "position_trading"
     },
     {
@@ -197,16 +350,38 @@
       "score": 55,
       "close": 555.0,
       "near_52w_pct": 88.8,
-      "wk_rsi": 62.3,
-      "wk_adx": 45.1,
+      "wk_rsi": 59.5,
+      "wk_adx": 45.5,
       "mo_rsi": 73.4,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (89%) + Wk RSI (62) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (89%) + Wk RSI (59) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (73)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
+      "ticker": "AALI",
+      "company": "Astra Agro Lestari Tbk.",
+      "score": 55,
+      "close": 9375.0,
+      "near_52w_pct": 92.8,
+      "wk_rsi": 58.8,
+      "wk_adx": 20.4,
+      "mo_rsi": 63.5,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (93%) + Wk RSI (59) + Wk ADX (20) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (63)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -216,7 +391,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-22 04:36:17 WIB",
+    "generated_at": "2026-12-22 04:56:10 WIB",
     "date": "2026-12-22",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -225,9 +400,9 @@
     "mode_warning": null,
     "intraday_count": 1,
     "ara_count": 0,
-    "bsjp_count": 0,
+    "bsjp_count": 1,
     "bpjs_count": 0,
-    "swing_count": 0,
+    "swing_count": 2,
     "trend_count": 0,
     "position_count": 5,
     "ara_disclaimer": "Pipeline ARA v2: deteksi Tipe 1 (Continuation) & Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% dari ARA nyata) tidak terdeteksi dari OHLCV. Precision: 8-15%. Backtest wajib sebelum live trading.",
@@ -256,7 +431,7 @@
     "after_liquidity": 67,
     "after_accumulation": 28,
     "after_trend": 3,
-    "after_smc": 1,
+    "after_smc": 2,
     "after_entry": 1,
     "final": 1
   },
