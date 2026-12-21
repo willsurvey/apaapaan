@@ -25,14 +25,14 @@
         "broker_signal": "Big Acc",
         "net_foreign_today": 19435412500,
         "net_foreign_3d": 0,
-        "acc_score": 45,
+        "acc_score": 60,
         "score_breakdown": {
           "broker": 35,
-          "foreign_1d": 0,
+          "foreign_1d": 15,
           "foreign_3d": 0,
           "candle": 10,
           "volume": 0,
-          "total": 45
+          "total": 60
         }
       },
       "trend": {
@@ -79,7 +79,7 @@
         "risk_note": "Max 2% dari total portofolio"
       },
       "scoring": {
-        "confidence_score": 50,
+        "confidence_score": 65,
         "tier": "MODERATE"
       },
       "signals": [
@@ -89,7 +89,7 @@
         "✅ Swing Structure: BULLISH"
       ],
       "warnings": [],
-      "updated_at": "17.33 WIB"
+      "updated_at": "17.53 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -274,7 +274,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-21 17:35:35 WIB",
+    "generated_at": "2026-12-21 17:54:13 WIB",
     "date": "2026-12-21",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -312,9 +312,9 @@
   "screening_summary": {
     "universe": 962,
     "after_liquidity": 67,
-    "after_accumulation": 22,
-    "after_trend": 1,
-    "after_smc": 1,
+    "after_accumulation": 28,
+    "after_trend": 3,
+    "after_smc": 2,
     "after_entry": 1,
     "final": 1
   },
