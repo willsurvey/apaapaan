@@ -89,7 +89,7 @@
         "✅ Swing Structure: BULLISH"
       ],
       "warnings": [],
-      "updated_at": "04.54 WIB"
+      "updated_at": "05.12 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -156,123 +156,7 @@
     }
   ],
   "bpjs_beli_pagi_jual_sore": [],
-  "swing_trading": [
-    {
-      "ticker": "ACES",
-      "company": "Aspirasi Hidup Indonesia Tbk",
-      "type": "WATCHLIST_SWING",
-      "score": 75,
-      "market_data": {
-        "close": 380.0,
-        "value_today": 7996107600,
-        "net_foreign": 2165257200
-      },
-      "technical": {
-        "stage2": true,
-        "ma50_slope": "+2.2%/10d",
-        "dist_ma20": "+5.0%",
-        "squeeze": "41%",
-        "vol_ratio": "142%",
-        "rsi": 65.6,
-        "atr_pct": "2.3%",
-        "dist_52w_high": "-2.2%",
-        "ma20": 361.8,
-        "ma50": 347.44,
-        "ma200": 343.7
-      },
-      "trading_plan": {
-        "strategy": "Beli sekarang, hold max 20 hari",
-        "entry": 380,
-        "target": 418,
-        "target_pct": "+10%",
-        "stop_loss": 358,
-        "stop_loss_pct": "-6%",
-        "max_hold_days": 20,
-        "exit_rule": "Jual jika sentuh 418 (+10%), ATAU cut loss di 358 (-6%), ATAU jual di hari ke-20.",
-        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
-      },
-      "signals_positive": [
-        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +2.2%/10d",
-        "Posisi ideal: +5.0% di atas MA20",
-        "Squeeze moderat (41%)",
-        "Di atas MA200 — tren primer bullish",
-        "ATR rendah (2.3%)",
-        "Dekat 52w high (-2.2%)",
-        "Asing beli bersih (Rp 2.2B)"
-      ],
-      "signals_negative": [
-        "Volume belum kering (142%)",
-        "RSI overbought (66)"
-      ],
-      "backtest_stats": {
-        "golden_setup_pf": "1.60x",
-        "golden_setup_ev": "+2.14%",
-        "golden_setup_wr": "48.8%",
-        "golden_setup_dd": "-5.5%",
-        "total_backtest": "467.390 hari (956 saham IHSG)",
-        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
-      },
-      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
-      "rank": 1
-    },
-    {
-      "ticker": "IDEA",
-      "company": "Idea Indonesia Akademi Tbk.",
-      "type": "WATCHLIST_SWING",
-      "score": 50,
-      "market_data": {
-        "close": 496.0,
-        "value_today": 3684881000,
-        "net_foreign": 100637400
-      },
-      "technical": {
-        "stage2": true,
-        "ma50_slope": "+35.2%/10d",
-        "dist_ma20": "+28.7%",
-        "squeeze": "50%",
-        "vol_ratio": "103%",
-        "rsi": 65.7,
-        "atr_pct": "11.7%",
-        "dist_52w_high": "-8.2%",
-        "ma20": 385.4,
-        "ma50": 274.38,
-        "ma200": 129.47
-      },
-      "trading_plan": {
-        "strategy": "Beli sekarang, hold max 20 hari",
-        "entry": 496,
-        "target": 545,
-        "target_pct": "+10%",
-        "stop_loss": 466,
-        "stop_loss_pct": "-6%",
-        "max_hold_days": 20,
-        "exit_rule": "Jual jika sentuh 545 (+10%), ATAU cut loss di 466 (-6%), ATAU jual di hari ke-20.",
-        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
-      },
-      "signals_positive": [
-        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +35.2%/10d",
-        "Squeeze moderat (50%)",
-        "Di atas MA200 — tren primer bullish",
-        "Dekat 52w high (-8.2%)",
-        "Asing beli bersih (Rp 0.1B)"
-      ],
-      "signals_negative": [
-        "Overextended (+28.7% di atas MA20)",
-        "Volume belum kering (103%)",
-        "RSI overbought (66)"
-      ],
-      "backtest_stats": {
-        "golden_setup_pf": "1.60x",
-        "golden_setup_ev": "+2.14%",
-        "golden_setup_wr": "48.8%",
-        "golden_setup_dd": "-5.5%",
-        "total_backtest": "467.390 hari (956 saham IHSG)",
-        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
-      },
-      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
-      "rank": 2
-    }
-  ],
+  "swing_trading": [],
   "trend_following": [],
   "position_trading": [
     {
@@ -391,7 +275,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-22 04:56:10 WIB",
+    "generated_at": "2026-12-22 05:14:21 WIB",
     "date": "2026-12-22",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -402,7 +286,7 @@
     "ara_count": 0,
     "bsjp_count": 1,
     "bpjs_count": 0,
-    "swing_count": 2,
+    "swing_count": 0,
     "trend_count": 0,
     "position_count": 5,
     "ara_disclaimer": "Pipeline ARA v2: deteksi Tipe 1 (Continuation) & Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% dari ARA nyata) tidak terdeteksi dari OHLCV. Precision: 8-15%. Backtest wajib sebelum live trading.",
