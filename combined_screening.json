@@ -90,7 +90,7 @@
         "✅ Pullback ke MA50 (0.4% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "00.13 WIB"
+      "updated_at": "00.33 WIB"
     }
   ],
   "logika_baru_calon_ara": [
@@ -149,10 +149,10 @@
       "d2_body_pct": 0.529,
       "d2_vol_ratio_ma20": 3.59,
       "m1_last15_green": 10,
-      "m1_close_vs_vwap": 0.02,
+      "m1_close_vs_vwap": 0.38,
       "m1_close_pos_intra": 0.323,
-      "m1_high_timing": 0.043,
-      "m1_n_bars": 116,
+      "m1_high_timing": 0.034,
+      "m1_n_bars": 118,
       "m1_data_available": true,
       "above_ma20": false,
       "above_ma50": true,
@@ -167,19 +167,19 @@
         "Body kecil D-1: 0.29 (candle akumulasi)",
         "Close pos rendah: 0.32 (buyers absorbed selling)",
         "Range expansion: 2.1x avg-5d",
-        "Close sedikit di atas VWAP: +0.0%",
+        "Close sedikit di atas VWAP: +0.4%",
         "Broker signal: Big Accumulation (+10 poin)"
       ],
       "signals_negative": [
-        "Closing flat bias: 5/14 bar flat — indikasi tidak aktif",
-        "High intraday di awal sesi (4%) — profit taking sore"
+        "Closing flat bias: 4/14 bar flat — indikasi tidak aktif",
+        "High intraday di awal sesi (3%) — profit taking sore"
       ],
       "universe_sources": [
         "GURU_92",
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "00:14 WIB"
+      "generated_at": "00:33 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -304,7 +304,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-22 00:15:07 WIB",
+    "generated_at": "2026-12-22 00:34:51 WIB",
     "date": "2026-12-22",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
