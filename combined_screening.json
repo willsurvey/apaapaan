@@ -89,7 +89,7 @@
         "✅ Swing Structure: BULLISH"
       ],
       "warnings": [],
-      "updated_at": "22.15 WIB"
+      "updated_at": "22.33 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -274,7 +274,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-21 22:16:49 WIB",
+    "generated_at": "2026-12-21 22:35:23 WIB",
     "date": "2026-12-21",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -310,7 +310,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 962,
+    "universe": 952,
     "after_liquidity": 67,
     "after_accumulation": 28,
     "after_trend": 3,
