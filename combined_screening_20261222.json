@@ -6,27 +6,27 @@
       "ticker": "ASPR",
       "company": "Asia Pramulia Tbk.",
       "tier": "A",
-      "score": 87,
+      "score": 95,
       "market_data": {
-        "close": 254.0,
-        "change_pct": 9.57,
-        "value_today": 31941845000,
+        "close": 258.0,
+        "change_pct": 12.17,
+        "value_today": 34284380600,
         "net_foreign": 0,
         "iep": 222,
-        "iep_change_pct": -12.598425196850393
+        "iep_change_pct": -13.953488372093023
       },
       "bsjp_features": {
-        "vol_ratio20": 4.76,
-        "body_pct": 14.41,
-        "close_pos_pct": 94.1,
+        "vol_ratio20": 5.02,
+        "body_pct": 16.22,
+        "close_pos_pct": 94.7,
         "above_ma20": true,
         "above_ma50": true,
         "above_ma200": true,
-        "atr_pct": 6.83
+        "atr_pct": 6.84
       },
       "entry_plan": {
         "strategy": "Beli di sesi akhir (14:30-15:45 WIB)",
-        "entry_range": "252 – 254",
+        "entry_range": "256 – 258",
         "entry_note": "Limit order di harga saat ini atau sedikit di bawahnya",
         "stop_loss": 220,
         "stop_note": "Jika gap down besok, cut di bawah low hari ini",
@@ -47,9 +47,9 @@
         "from_top_value": true
       },
       "signals_positive": [
-        "Volume spike 4.8x MA20",
-        "Candle hijau sangat kuat (14.4%)",
-        "Tutup dekat puncak (94%)",
+        "Volume spike kuat 5.0x MA20",
+        "Candle hijau sangat kuat (16.2%)",
+        "Tutup dekat puncak (95%)",
         "Uptrend penuh: di atas MA20, MA50, MA200",
         "MA20 sedang naik — tren menguat",
         "Masuk screener volume explosion Stockbit",
@@ -66,6 +66,29 @@
   "swing_trading": [],
   "trend_following": [],
   "position_trading": [
+    {
+      "ticker": "GULA",
+      "company": "Aman Agrindo Tbk.",
+      "score": 65,
+      "close": 870.0,
+      "near_52w_pct": 99.4,
+      "wk_rsi": 55.4,
+      "wk_adx": 32.3,
+      "mo_rsi": 68.9,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (99%) + Wk RSI (55) + Wk ADX (32) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (99%) — breakout potential",
+        "Monthly RSI kuat (69)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
     {
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
@@ -93,18 +116,18 @@
       "ticker": "BSSR",
       "company": "Baramulti Suksessarana Tbk.",
       "score": 65,
-      "close": 5075.0,
-      "near_52w_pct": 96.2,
-      "wk_rsi": 61.1,
+      "close": 5100.0,
+      "near_52w_pct": 96.7,
+      "wk_rsi": 61.5,
       "wk_adx": 43.2,
-      "mo_rsi": 84.9,
+      "mo_rsi": 85.0,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (96%) + Wk RSI (61) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (96%) — breakout potential",
+        "Near 52W High (97%) + Wk RSI (62) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (97%) — breakout potential",
         "Monthly RSI kuat (85)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -116,18 +139,18 @@
       "ticker": "POLA",
       "company": "Pool Advista Finance Tbk.",
       "score": 65,
-      "close": 149.0,
-      "near_52w_pct": 96.8,
-      "wk_rsi": 70.9,
+      "close": 148.0,
+      "near_52w_pct": 96.1,
+      "wk_rsi": 70.7,
       "wk_adx": 48.6,
-      "mo_rsi": 71.4,
+      "mo_rsi": 71.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (71) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
+        "Near 52W High (96%) + Wk RSI (71) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
         "Monthly RSI kuat (71)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -156,33 +179,11 @@
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
-    },
-    {
-      "ticker": "AALI",
-      "company": "Astra Agro Lestari Tbk.",
-      "score": 55,
-      "close": 9350.0,
-      "near_52w_pct": 92.6,
-      "wk_rsi": 58.5,
-      "wk_adx": 20.4,
-      "mo_rsi": 63.4,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (59) + Wk ADX (20) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (63)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
     }
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-22 14:35:23 WIB",
+    "generated_at": "2026-12-22 14:53:33 WIB",
     "date": "2026-12-22",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -210,8 +211,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5161,
-    "ihsg_change_pct": -0.58,
+    "ihsg_close": 5163,
+    "ihsg_change_pct": -0.55,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -219,9 +220,9 @@
   },
   "screening_summary": {
     "universe": 962,
-    "after_liquidity": 60,
-    "after_accumulation": 16,
-    "after_trend": 1,
+    "after_liquidity": 62,
+    "after_accumulation": 15,
+    "after_trend": 2,
     "after_smc": 0,
     "after_entry": 0,
     "final": 0
