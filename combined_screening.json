@@ -7,11 +7,35 @@
   "trend_following": [],
   "position_trading": [
     {
+      "ticker": "POLA",
+      "company": "Pool Advista Finance Tbk.",
+      "score": 70,
+      "close": 152.0,
+      "near_52w_pct": 98.7,
+      "wk_rsi": 71.4,
+      "wk_adx": 48.6,
+      "mo_rsi": 71.7,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (99%) + Wk RSI (71) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (99%) — breakout potential",
+        "Monthly RSI kuat (72)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish",
+        "Asing beli bersih (Rp 0.7B)"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
       "score": 65,
-      "close": 1060.0,
-      "near_52w_pct": 96.4,
+      "close": 1065.0,
+      "near_52w_pct": 96.8,
       "wk_rsi": 57.8,
       "wk_adx": 44.4,
       "mo_rsi": 84.5,
@@ -20,8 +44,8 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (96%) + Wk RSI (58) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (96%) — breakout potential",
+        "Near 52W High (97%) + Wk RSI (58) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (97%) — breakout potential",
         "Monthly RSI kuat (85)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -53,34 +77,11 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "POLA",
-      "company": "Pool Advista Finance Tbk.",
-      "score": 60,
-      "close": 143.0,
-      "near_52w_pct": 92.9,
-      "wk_rsi": 71.4,
-      "wk_adx": 48.6,
-      "mo_rsi": 71.7,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (71) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (72)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 0.7B)"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
       "ticker": "AYAM",
       "company": "Janu Putra Sejahtera Tbk.",
       "score": 55,
-      "close": 555.0,
-      "near_52w_pct": 88.8,
+      "close": 560.0,
+      "near_52w_pct": 89.6,
       "wk_rsi": 60.1,
       "wk_adx": 45.5,
       "mo_rsi": 73.6,
@@ -89,7 +90,7 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (89%) + Wk RSI (60) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (90%) + Wk RSI (60) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (74)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -101,8 +102,8 @@
       "ticker": "AALI",
       "company": "Astra Agro Lestari Tbk.",
       "score": 55,
-      "close": 9375.0,
-      "near_52w_pct": 92.8,
+      "close": 9350.0,
+      "near_52w_pct": 92.6,
       "wk_rsi": 58.5,
       "wk_adx": 20.4,
       "mo_rsi": 63.4,
@@ -122,7 +123,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-23 04:35:28 WIB",
+    "generated_at": "2026-12-23 04:56:43 WIB",
     "date": "2026-12-23",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
