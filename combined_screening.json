@@ -34,8 +34,8 @@
         }
       },
       "trend": {
-        "ma50": 2658.0,
-        "gap_from_ma50_pct": 5.35,
+        "ma50": 2652.0,
+        "gap_from_ma50_pct": 3.32,
         "ma50_slope": "POSITIVE"
       },
       "smc": {
@@ -83,10 +83,11 @@
       "signals": [
         "✅ Broker Signal: Big Acc",
         "✅ Net Foreign Buy hari ini: Rp1.7B",
-        "✅ Harga di zona FVG aktif"
+        "✅ Harga di zona FVG aktif",
+        "✅ Pullback ke MA50 (3.3% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "23.55 WIB"
+      "updated_at": "00.14 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -96,25 +97,25 @@
   "trend_following": [],
   "position_trading": [
     {
-      "ticker": "TRUK",
-      "company": "Guna Timur Raya Tbk.",
+      "ticker": "POLA",
+      "company": "Pool Advista Finance Tbk.",
       "score": 70,
-      "close": 6150.0,
-      "near_52w_pct": 99.2,
-      "wk_rsi": 78.9,
-      "wk_adx": 52.2,
-      "mo_rsi": 92.0,
+      "close": 152.0,
+      "near_52w_pct": 98.7,
+      "wk_rsi": 74.3,
+      "wk_adx": 49.0,
+      "mo_rsi": 73.5,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (99%) + Wk RSI (79) + Wk ADX (52) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (99%) + Wk RSI (74) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
         "Sangat dekat ATH (99%) — breakout potential",
-        "Monthly RSI kuat (92)",
+        "Monthly RSI kuat (74)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 0.1B)"
+        "Asing beli bersih (Rp 0.4B)"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -123,7 +124,7 @@
       "ticker": "GULA",
       "company": "Aman Agrindo Tbk.",
       "score": 65,
-      "close": 870.0,
+      "close": 865.0,
       "near_52w_pct": 98.9,
       "wk_rsi": 55.4,
       "wk_adx": 32.4,
@@ -169,8 +170,8 @@
       "ticker": "BSSR",
       "company": "Baramulti Suksessarana Tbk.",
       "score": 65,
-      "close": 5100.0,
-      "near_52w_pct": 96.7,
+      "close": 5075.0,
+      "near_52w_pct": 96.2,
       "wk_rsi": 61.5,
       "wk_adx": 43.2,
       "mo_rsi": 85.0,
@@ -179,8 +180,8 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (62) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
+        "Near 52W High (96%) + Wk RSI (62) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
         "Monthly RSI kuat (85)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -189,24 +190,23 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "POLA",
-      "company": "Pool Advista Finance Tbk.",
-      "score": 60,
-      "close": 171.0,
-      "near_52w_pct": 94.5,
-      "wk_rsi": 74.3,
-      "wk_adx": 49.0,
-      "mo_rsi": 73.5,
+      "ticker": "AYAM",
+      "company": "Janu Putra Sejahtera Tbk.",
+      "score": 55,
+      "close": 560.0,
+      "near_52w_pct": 89.6,
+      "wk_rsi": 59.5,
+      "wk_adx": 45.5,
+      "mo_rsi": 73.4,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (94%) + Wk RSI (74) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (74)",
+        "Near 52W High (90%) + Wk RSI (59) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (73)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 0.4B)"
+        "Di atas MA200 Daily — tren primer bullish"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -214,8 +214,8 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-23 23:56:38 WIB",
-    "date": "2026-12-23",
+    "generated_at": "2026-12-24 00:15:41 WIB",
+    "date": "2026-12-24",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
     "pipeline_version": "v7.0",
@@ -242,8 +242,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5189,
-    "ihsg_change_pct": -0.05,
+    "ihsg_close": 5191,
+    "ihsg_change_pct": 0.01,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
