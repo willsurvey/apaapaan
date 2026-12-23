@@ -7,30 +7,6 @@
   "trend_following": [],
   "position_trading": [
     {
-      "ticker": "POLA",
-      "company": "Pool Advista Finance Tbk.",
-      "score": 70,
-      "close": 152.0,
-      "near_52w_pct": 98.7,
-      "wk_rsi": 71.4,
-      "wk_adx": 48.6,
-      "mo_rsi": 71.7,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (99%) + Wk RSI (71) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (99%) — breakout potential",
-        "Monthly RSI kuat (72)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 0.7B)"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
       "score": 65,
@@ -77,6 +53,29 @@
       "pipeline": "position_trading"
     },
     {
+      "ticker": "POLA",
+      "company": "Pool Advista Finance Tbk.",
+      "score": 65,
+      "close": 152.0,
+      "near_52w_pct": 98.7,
+      "wk_rsi": 71.4,
+      "wk_adx": 48.6,
+      "mo_rsi": 71.7,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (99%) + Wk RSI (71) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (99%) — breakout potential",
+        "Monthly RSI kuat (72)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "AYAM",
       "company": "Janu Putra Sejahtera Tbk.",
       "score": 55,
@@ -99,21 +98,21 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "AALI",
-      "company": "Astra Agro Lestari Tbk.",
+      "ticker": "MKAP",
+      "company": "Multikarya Asia Pasifik Raya Tbk.",
       "score": 55,
-      "close": 9350.0,
-      "near_52w_pct": 92.6,
-      "wk_rsi": 58.5,
-      "wk_adx": 20.4,
-      "mo_rsi": 63.4,
+      "close": 1180.0,
+      "near_52w_pct": 92.9,
+      "wk_rsi": 62.5,
+      "wk_adx": 43.7,
+      "mo_rsi": 84.2,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (59) + Wk ADX (20) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (63)",
+        "Near 52W High (93%) + Wk RSI (62) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (84)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -123,7 +122,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-23 07:53:25 WIB",
+    "generated_at": "2026-12-23 08:13:52 WIB",
     "date": "2026-12-23",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -160,9 +159,9 @@
   },
   "screening_summary": {
     "universe": 962,
-    "after_liquidity": 55,
-    "after_accumulation": 22,
-    "after_trend": 3,
+    "after_liquidity": 0,
+    "after_accumulation": 0,
+    "after_trend": 0,
     "after_smc": 0,
     "after_entry": 0,
     "final": 0
