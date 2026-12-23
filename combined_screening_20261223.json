@@ -56,10 +56,10 @@
       "d2_body_pct": 0.462,
       "d2_vol_ratio_ma20": 3.91,
       "m1_last15_green": 11,
-      "m1_close_vs_vwap": 3.89,
+      "m1_close_vs_vwap": 3.97,
       "m1_close_pos_intra": 0.705,
-      "m1_high_timing": 0.955,
-      "m1_n_bars": 88,
+      "m1_high_timing": 0.965,
+      "m1_n_bars": 86,
       "m1_data_available": true,
       "above_ma20": true,
       "above_ma50": true,
@@ -75,7 +75,7 @@
         "Range expansion: 2.3x avg-5d",
         "Harga di atas MA20",
         "Close intraday kuat: 0.70 (mendekati high harian)",
-        "Close di atas VWAP: +3.9%",
+        "Close di atas VWAP: +4.0%",
         "High intraday di akhir sesi (96%)",
         "Broker signal: Big Accumulation (+10 poin)"
       ],
@@ -87,7 +87,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "16:33 WIB"
+      "generated_at": "16:55 WIB"
     },
     {
       "ticker": "PTRO",
@@ -143,11 +143,11 @@
       "d2_change_pct": 7.31,
       "d2_body_pct": 0.722,
       "d2_vol_ratio_ma20": 1.83,
-      "m1_last15_green": 12,
-      "m1_close_vs_vwap": -0.74,
+      "m1_last15_green": 13,
+      "m1_close_vs_vwap": -0.86,
       "m1_close_pos_intra": 0.442,
       "m1_high_timing": 0.119,
-      "m1_n_bars": 328,
+      "m1_n_bars": 329,
       "m1_data_available": true,
       "above_ma20": true,
       "above_ma50": false,
@@ -168,7 +168,7 @@
         "Broker signal: Big Accumulation (+10 poin)"
       ],
       "signals_negative": [
-        "Closing flat bias: 12/14 bar flat — indikasi tidak aktif",
+        "Closing flat bias: 13/14 bar flat — indikasi tidak aktif",
         "High intraday di awal sesi (12%) — profit taking sore"
       ],
       "universe_sources": [
@@ -177,7 +177,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "16:33 WIB"
+      "generated_at": "16:54 WIB"
     },
     {
       "ticker": "BKDP",
@@ -229,15 +229,15 @@
       "d1_close_pos": 0.632,
       "d1_bullish": true,
       "d1_range_expansion": 2.53,
-      "d1_value_rp": 555605050000,
+      "d1_value_rp": 555599100000,
       "d2_change_pct": 4.21,
       "d2_body_pct": 0.4,
       "d2_vol_ratio_ma20": 2.52,
       "m1_last15_green": 11,
-      "m1_close_vs_vwap": -3.47,
+      "m1_close_vs_vwap": -1.29,
       "m1_close_pos_intra": 0.632,
-      "m1_high_timing": 0.537,
-      "m1_n_bars": 246,
+      "m1_high_timing": 0.534,
+      "m1_n_bars": 247,
       "m1_data_available": true,
       "above_ma20": false,
       "above_ma50": false,
@@ -256,15 +256,14 @@
         "Broker signal: Big Accumulation (+10 poin)"
       ],
       "signals_negative": [
-        "Closing flat bias: 8/14 bar flat — indikasi tidak aktif",
-        "Close di bawah VWAP: -3.5%"
+        "Closing flat bias: 9/14 bar flat — indikasi tidak aktif"
       ],
       "universe_sources": [
         "SCREENER_VOL_EXPLOSION",
         "GURU_92"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "16:33 WIB"
+      "generated_at": "16:54 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -391,7 +390,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-23 16:34:23 WIB",
+    "generated_at": "2026-12-23 16:56:08 WIB",
     "date": "2026-12-23",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
