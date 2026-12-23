@@ -86,7 +86,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "23.13 WIB"
+      "updated_at": "23.35 WIB"
     }
   ],
   "logika_baru_calon_ara": [],
@@ -100,7 +100,7 @@
       "company": "Guna Timur Raya Tbk.",
       "score": 70,
       "close": 6150.0,
-      "near_52w_pct": 99.6,
+      "near_52w_pct": 99.2,
       "wk_rsi": 78.9,
       "wk_adx": 52.2,
       "mo_rsi": 92.0,
@@ -109,8 +109,8 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (100%) + Wk RSI (79) + Wk ADX (52) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (100%) — breakout potential",
+        "Near 52W High (99%) + Wk RSI (79) + Wk ADX (52) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (99%) — breakout potential",
         "Monthly RSI kuat (92)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
@@ -214,7 +214,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-23 23:14:18 WIB",
+    "generated_at": "2026-12-23 23:36:12 WIB",
     "date": "2026-12-23",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
