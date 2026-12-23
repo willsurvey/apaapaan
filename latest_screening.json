@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-23 17:34:58 WIB",
+  "generated_at": "2026-12-23 17:54:33 WIB",
   "date": "2026-12-23",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -18,7 +18,7 @@
   "screening_summary": {
     "universe": 962,
     "after_liquidity": 68,
-    "after_accumulation": 17,
+    "after_accumulation": 16,
     "after_trend": 2,
     "after_smc": 2,
     "after_entry": 1,
@@ -129,7 +129,7 @@
         "✅ Harga di zona FVG aktif"
       ],
       "warnings": [],
-      "updated_at": "17.33 WIB"
+      "updated_at": "17.53 WIB"
     }
   ]
 }
