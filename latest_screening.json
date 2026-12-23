@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "generated_at": "2026-12-24 01:34:20 WIB",
+  "generated_at": "2026-12-24 01:56:12 WIB",
   "date": "2026-12-24",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -8,12 +8,12 @@
   "mode_warning": null,
   "total_saham": 1,
   "market_context": {
+    "ihsg_close": 5191,
+    "ihsg_change_pct": 0.01,
+    "ihsg_trend": "BEARISH",
+    "ihsg_above_ma50": false,
     "market_safe": true,
-    "warning": null,
-    "ihsg_trend": "UNKNOWN",
-    "ihsg_close": 0,
-    "ihsg_change_pct": 0,
-    "ihsg_above_ma50": true
+    "warning": null
   },
   "screening_summary": {
     "universe": 962,
@@ -130,7 +130,7 @@
         "✅ Pullback ke MA50 (3.3% di atas MA50)"
       ],
       "warnings": [],
-      "updated_at": "01.33 WIB"
+      "updated_at": "01.54 WIB"
     }
   ]
 }
