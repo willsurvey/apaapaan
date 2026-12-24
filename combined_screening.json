@@ -88,7 +88,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:55 WIB"
+      "generated_at": "00:16 WIB"
     },
     {
       "ticker": "PTRO",
@@ -177,13 +177,130 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:54 WIB"
+      "generated_at": "00:16 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
   "bpjs_beli_pagi_jual_sore": [],
   "swing_trading": [],
-  "trend_following": [],
+  "trend_following": [
+    {
+      "ticker": "TRUK",
+      "company": "Guna Timur Raya Tbk.",
+      "score": 75,
+      "close": 6150.0,
+      "adx": 59.3,
+      "rsi": 69.9,
+      "macd_hist": 21.6439,
+      "wk_adx": 52.2,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.1,
+      "stop_loss_pct": 0.07,
+      "max_hold_days": 20,
+      "signals_positive": [
+        "Stage 2 + ADX kuat (59) + RSI sehat (70) + MACD positif — WR historis 54.7% (hit +10% dalam 20 hari)",
+        "Momentum 5 hari positif (+55.7%)",
+        "Di atas MA200 — tren primer bullish",
+        "Weekly ADX kuat (52)",
+        "Weekly OBV di atas MA20 — akumulasi mingguan positif",
+        "Asing beli bersih (Rp 0.1B)"
+      ],
+      "signals_negative": [],
+      "pipeline": "trend_following"
+    },
+    {
+      "ticker": "IDEA",
+      "company": "Idea Indonesia Akademi Tbk.",
+      "score": 70,
+      "close": 595.0,
+      "adx": 50.9,
+      "rsi": 69.3,
+      "macd_hist": 9.9919,
+      "wk_adx": 47.7,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.1,
+      "stop_loss_pct": 0.07,
+      "max_hold_days": 20,
+      "signals_positive": [
+        "Stage 2 + ADX kuat (51) + RSI sehat (69) + MACD positif — WR historis 54.7% (hit +10% dalam 20 hari)",
+        "Momentum 5 hari positif (+58.2%)",
+        "Di atas MA200 — tren primer bullish",
+        "Weekly ADX kuat (48)",
+        "Weekly OBV di atas MA20 — akumulasi mingguan positif"
+      ],
+      "signals_negative": [],
+      "pipeline": "trend_following"
+    },
+    {
+      "ticker": "ASPR",
+      "company": "Asia Pramulia Tbk.",
+      "score": 70,
+      "close": 242.0,
+      "adx": 34.5,
+      "rsi": 62.4,
+      "macd_hist": 0.1257,
+      "wk_adx": 27.5,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.1,
+      "stop_loss_pct": 0.07,
+      "max_hold_days": 20,
+      "signals_positive": [
+        "Stage 2 + ADX kuat (34) + RSI sehat (62) + MACD positif — WR historis 54.7% (hit +10% dalam 20 hari)",
+        "Di atas MA200 — tren primer bullish",
+        "Weekly ADX kuat (28)",
+        "Weekly OBV di atas MA20 — akumulasi mingguan positif",
+        "Asing beli bersih (Rp 2.6B)"
+      ],
+      "signals_negative": [],
+      "pipeline": "trend_following"
+    },
+    {
+      "ticker": "GULA",
+      "company": "Aman Agrindo Tbk.",
+      "score": 70,
+      "close": 870.0,
+      "adx": 38.5,
+      "rsi": 69.0,
+      "macd_hist": 5.575,
+      "wk_adx": 32.4,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.1,
+      "stop_loss_pct": 0.07,
+      "max_hold_days": 20,
+      "signals_positive": [
+        "Stage 2 + ADX kuat (38) + RSI sehat (69) + MACD positif — WR historis 54.7% (hit +10% dalam 20 hari)",
+        "Momentum 5 hari positif (+6.1%)",
+        "Di atas MA200 — tren primer bullish",
+        "Weekly ADX kuat (32)",
+        "Weekly OBV di atas MA20 — akumulasi mingguan positif"
+      ],
+      "signals_negative": [],
+      "pipeline": "trend_following"
+    },
+    {
+      "ticker": "BEKS",
+      "company": "Bank Pembangunan Daerah Banten Tbk.",
+      "score": 70,
+      "close": 29.0,
+      "adx": 31.5,
+      "rsi": 57.1,
+      "macd_hist": 0.1122,
+      "wk_adx": 31.5,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.1,
+      "stop_loss_pct": 0.07,
+      "max_hold_days": 20,
+      "signals_positive": [
+        "Stage 2 + ADX kuat (32) + RSI sehat (57) + MACD positif — WR historis 54.7% (hit +10% dalam 20 hari)",
+        "Momentum 5 hari positif (+3.6%)",
+        "Di atas MA200 — tren primer bullish",
+        "Weekly ADX kuat (32)",
+        "Weekly OBV di atas MA20 — akumulasi mingguan positif"
+      ],
+      "signals_negative": [],
+      "pipeline": "trend_following"
+    }
+  ],
   "position_trading": [
     {
       "ticker": "TRUK",
@@ -304,8 +421,8 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-24 23:56:06 WIB",
-    "date": "2026-12-24",
+    "generated_at": "2026-12-25 00:17:29 WIB",
+    "date": "2026-12-25",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
     "pipeline_version": "v7.0",
@@ -316,7 +433,7 @@
     "bsjp_count": 0,
     "bpjs_count": 0,
     "swing_count": 0,
-    "trend_count": 0,
+    "trend_count": 5,
     "position_count": 5,
     "ara_disclaimer": "Pipeline ARA v2: deteksi Tipe 1 (Continuation) & Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% dari ARA nyata) tidak terdeteksi dari OHLCV. Precision: 8-15%. Backtest wajib sebelum live trading.",
     "bsjp_disclaimer": "Pipeline BSJP v1: hold overnight, jual pagi hari. Win rate historis: Tier S ~70%, Tier A ~64% (spike >2%). Backtest 252.480 hari perdagangan IHSG. Selalu pasang stop loss.",
