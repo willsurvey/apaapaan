@@ -56,10 +56,10 @@
       "d2_body_pct": 0.462,
       "d2_vol_ratio_ma20": 3.91,
       "m1_last15_green": 11,
-      "m1_close_vs_vwap": 3.89,
+      "m1_close_vs_vwap": 2.34,
       "m1_close_pos_intra": 0.705,
-      "m1_high_timing": 0.955,
-      "m1_n_bars": 88,
+      "m1_high_timing": 0.954,
+      "m1_n_bars": 87,
       "m1_data_available": true,
       "above_ma20": true,
       "above_ma50": true,
@@ -76,8 +76,8 @@
         "Range expansion: 2.4x avg-5d",
         "Harga di atas MA20",
         "Close intraday kuat: 0.70 (mendekati high harian)",
-        "Close di atas VWAP: +3.9%",
-        "High intraday di akhir sesi (96%)",
+        "Close di atas VWAP: +2.3%",
+        "High intraday di akhir sesi (95%)",
         "Broker signal: Big Accumulation (+10 poin)"
       ],
       "signals_negative": [
@@ -88,7 +88,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "00:45 WIB"
+      "generated_at": "01:13 WIB"
     },
     {
       "ticker": "PTRO",
@@ -145,7 +145,7 @@
       "d2_body_pct": 0.722,
       "d2_vol_ratio_ma20": 1.83,
       "m1_last15_green": 13,
-      "m1_close_vs_vwap": -0.74,
+      "m1_close_vs_vwap": -0.56,
       "m1_close_pos_intra": 0.442,
       "m1_high_timing": 0.119,
       "m1_n_bars": 329,
@@ -177,7 +177,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "00:45 WIB"
+      "generated_at": "01:13 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -256,6 +256,29 @@
       "pipeline": "position_trading"
     },
     {
+      "ticker": "BSSR",
+      "company": "Baramulti Suksessarana Tbk.",
+      "score": 65,
+      "close": 5100.0,
+      "near_52w_pct": 96.7,
+      "wk_rsi": 61.5,
+      "wk_adx": 43.2,
+      "mo_rsi": 85.0,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (97%) + Wk RSI (62) + Wk ADX (43) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (97%) — breakout potential",
+        "Monthly RSI kuat (85)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "POLA",
       "company": "Pool Advista Finance Tbk.",
       "score": 60,
@@ -277,34 +300,11 @@
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
-    },
-    {
-      "ticker": "PKPK",
-      "company": "Paragon Karya Perkasa Tbk",
-      "score": 60,
-      "close": 7075.0,
-      "near_52w_pct": 90.4,
-      "wk_rsi": 70.3,
-      "wk_adx": 46.6,
-      "mo_rsi": 91.8,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (90%) + Wk RSI (70) + Wk ADX (47) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (92)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish",
-        "Asing beli bersih (Rp 4.2B)"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
     }
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-26 00:46:37 WIB",
+    "generated_at": "2026-12-26 01:14:20 WIB",
     "date": "2026-12-26",
     "mode": "FULL_STOCKBIT",
     "session_label": "PRE_MARKET_WEEKEND (Saturday)",
@@ -340,10 +340,10 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 372,
-    "after_liquidity": 0,
-    "after_accumulation": 0,
-    "after_trend": 0,
+    "universe": 962,
+    "after_liquidity": 68,
+    "after_accumulation": 17,
+    "after_trend": 2,
     "after_smc": 0,
     "after_entry": 0,
     "final": 0
