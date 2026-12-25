@@ -88,7 +88,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "12:33 WIB"
+      "generated_at": "12:54 WIB"
     },
     {
       "ticker": "PTRO",
@@ -177,7 +177,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "12:33 WIB"
+      "generated_at": "12:53 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -304,7 +304,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-25 12:34:36 WIB",
+    "generated_at": "2026-12-25 12:54:52 WIB",
     "date": "2026-12-25",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -340,7 +340,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 953,
+    "universe": 962,
     "after_liquidity": 68,
     "after_accumulation": 17,
     "after_trend": 2,
