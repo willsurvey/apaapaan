@@ -56,10 +56,10 @@
       "d2_body_pct": 0.462,
       "d2_vol_ratio_ma20": 3.91,
       "m1_last15_green": 11,
-      "m1_close_vs_vwap": 2.34,
+      "m1_close_vs_vwap": 3.89,
       "m1_close_pos_intra": 0.705,
-      "m1_high_timing": 0.954,
-      "m1_n_bars": 87,
+      "m1_high_timing": 0.955,
+      "m1_n_bars": 88,
       "m1_data_available": true,
       "above_ma20": true,
       "above_ma50": true,
@@ -76,8 +76,8 @@
         "Range expansion: 2.4x avg-5d",
         "Harga di atas MA20",
         "Close intraday kuat: 0.70 (mendekati high harian)",
-        "Close di atas VWAP: +2.3%",
-        "High intraday di akhir sesi (95%)",
+        "Close di atas VWAP: +3.9%",
+        "High intraday di akhir sesi (96%)",
         "Broker signal: Big Accumulation (+10 poin)"
       ],
       "signals_negative": [
@@ -88,7 +88,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "18:14 WIB"
+      "generated_at": "18:34 WIB"
     },
     {
       "ticker": "PTRO",
@@ -145,7 +145,7 @@
       "d2_body_pct": 0.722,
       "d2_vol_ratio_ma20": 1.83,
       "m1_last15_green": 13,
-      "m1_close_vs_vwap": -0.56,
+      "m1_close_vs_vwap": -0.74,
       "m1_close_pos_intra": 0.442,
       "m1_high_timing": 0.119,
       "m1_n_bars": 329,
@@ -177,7 +177,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "18:14 WIB"
+      "generated_at": "18:33 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -304,7 +304,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-25 18:14:54 WIB",
+    "generated_at": "2026-12-25 18:34:50 WIB",
     "date": "2026-12-25",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
