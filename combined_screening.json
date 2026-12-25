@@ -56,10 +56,10 @@
       "d2_body_pct": 0.462,
       "d2_vol_ratio_ma20": 3.91,
       "m1_last15_green": 11,
-      "m1_close_vs_vwap": 2.34,
+      "m1_close_vs_vwap": 3.89,
       "m1_close_pos_intra": 0.705,
-      "m1_high_timing": 0.954,
-      "m1_n_bars": 87,
+      "m1_high_timing": 0.955,
+      "m1_n_bars": 88,
       "m1_data_available": true,
       "above_ma20": true,
       "above_ma50": true,
@@ -76,8 +76,8 @@
         "Range expansion: 2.4x avg-5d",
         "Harga di atas MA20",
         "Close intraday kuat: 0.70 (mendekati high harian)",
-        "Close di atas VWAP: +2.3%",
-        "High intraday di akhir sesi (95%)",
+        "Close di atas VWAP: +3.9%",
+        "High intraday di akhir sesi (96%)",
         "Broker signal: Big Accumulation (+10 poin)"
       ],
       "signals_negative": [
@@ -88,7 +88,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:54 WIB"
+      "generated_at": "00:14 WIB"
     },
     {
       "ticker": "PTRO",
@@ -145,7 +145,7 @@
       "d2_body_pct": 0.722,
       "d2_vol_ratio_ma20": 1.83,
       "m1_last15_green": 13,
-      "m1_close_vs_vwap": -0.56,
+      "m1_close_vs_vwap": -0.74,
       "m1_close_pos_intra": 0.442,
       "m1_high_timing": 0.119,
       "m1_n_bars": 329,
@@ -177,291 +177,12 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:53 WIB"
+      "generated_at": "00:14 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
   "bpjs_beli_pagi_jual_sore": [],
-  "swing_trading": [
-    {
-      "ticker": "BIKE",
-      "company": "Bhineka Inovasi Ketahanan Energi Tbk.",
-      "type": "WATCHLIST_SWING",
-      "score": 90,
-      "market_data": {
-        "close": 4610.0,
-        "value_today": 4177541000,
-        "net_foreign": -125506000
-      },
-      "technical": {
-        "stage2": true,
-        "ma50_slope": "+59.0%/10d",
-        "dist_ma20": "+3.3%",
-        "squeeze": "25%",
-        "vol_ratio": "22%",
-        "rsi": 55.0,
-        "atr_pct": "15.0%",
-        "dist_52w_high": "-25.3%",
-        "ma20": 4463.0,
-        "ma50": 2318.36,
-        "ma200": 1115.22
-      },
-      "trading_plan": {
-        "strategy": "Beli sekarang, hold max 20 hari",
-        "entry": 4610,
-        "target": 5075,
-        "target_pct": "+10%",
-        "stop_loss": 4330,
-        "stop_loss_pct": "-6%",
-        "max_hold_days": 20,
-        "exit_rule": "Jual jika sentuh 5,075 (+10%), ATAU cut loss di 4,330 (-6%), ATAU jual di hari ke-20.",
-        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
-      },
-      "signals_positive": [
-        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +59.0%/10d",
-        "Posisi ideal: +3.3% di atas MA20",
-        "Ultra Tight Squeeze: 25%",
-        "Volume kering: 22% dari MA20",
-        "RSI sweet spot (55) — momentum awal uptrend, WR 52.0%",
-        "Di atas MA200 — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "backtest_stats": {
-        "golden_setup_pf": "1.60x",
-        "golden_setup_ev": "+2.14%",
-        "golden_setup_wr": "48.8%",
-        "golden_setup_dd": "-5.5%",
-        "total_backtest": "467.390 hari (956 saham IHSG)",
-        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
-      },
-      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
-      "rank": 1
-    },
-    {
-      "ticker": "ACES",
-      "company": "Aspirasi Hidup Indonesia Tbk",
-      "type": "WATCHLIST_SWING",
-      "score": 70,
-      "market_data": {
-        "close": 376.0,
-        "value_today": 12725320800,
-        "net_foreign": -1411011400
-      },
-      "technical": {
-        "stage2": true,
-        "ma50_slope": "+2.6%/10d",
-        "dist_ma20": "+3.4%",
-        "squeeze": "44%",
-        "vol_ratio": "139%",
-        "rsi": 65.5,
-        "atr_pct": "2.2%",
-        "dist_52w_high": "-3.3%",
-        "ma20": 363.8,
-        "ma50": 349.2,
-        "ma200": 343.83
-      },
-      "trading_plan": {
-        "strategy": "Beli sekarang, hold max 20 hari",
-        "entry": 376,
-        "target": 414,
-        "target_pct": "+10%",
-        "stop_loss": 354,
-        "stop_loss_pct": "-6%",
-        "max_hold_days": 20,
-        "exit_rule": "Jual jika sentuh 414 (+10%), ATAU cut loss di 354 (-6%), ATAU jual di hari ke-20.",
-        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
-      },
-      "signals_positive": [
-        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +2.6%/10d",
-        "Posisi ideal: +3.4% di atas MA20",
-        "Squeeze moderat (44%)",
-        "Di atas MA200 — tren primer bullish",
-        "ATR rendah (2.2%)",
-        "Dekat 52w high (-3.3%)"
-      ],
-      "signals_negative": [
-        "Volume belum kering (139%)",
-        "RSI overbought (66)"
-      ],
-      "backtest_stats": {
-        "golden_setup_pf": "1.60x",
-        "golden_setup_ev": "+2.14%",
-        "golden_setup_wr": "48.8%",
-        "golden_setup_dd": "-5.5%",
-        "total_backtest": "467.390 hari (956 saham IHSG)",
-        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
-      },
-      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
-      "rank": 2
-    },
-    {
-      "ticker": "ASPR",
-      "company": "Asia Pramulia Tbk.",
-      "type": "WATCHLIST_SWING",
-      "score": 70,
-      "market_data": {
-        "close": 242.0,
-        "value_today": 6061185000,
-        "net_foreign": 2646672000
-      },
-      "technical": {
-        "stage2": true,
-        "ma50_slope": "+11.9%/10d",
-        "dist_ma20": "+7.3%",
-        "squeeze": "44%",
-        "vol_ratio": "132%",
-        "rsi": 62.4,
-        "atr_pct": "7.8%",
-        "dist_52w_high": "-60.8%",
-        "ma20": 225.5,
-        "ma50": 186.12,
-        "ma200": 182.57
-      },
-      "trading_plan": {
-        "strategy": "Beli sekarang, hold max 20 hari",
-        "entry": 242,
-        "target": 266,
-        "target_pct": "+10%",
-        "stop_loss": 228,
-        "stop_loss_pct": "-6%",
-        "max_hold_days": 20,
-        "exit_rule": "Jual jika sentuh 266 (+10%), ATAU cut loss di 228 (-6%), ATAU jual di hari ke-20.",
-        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
-      },
-      "signals_positive": [
-        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +11.9%/10d",
-        "Posisi ideal: +7.3% di atas MA20",
-        "Squeeze moderat (44%)",
-        "RSI sweet spot (62) — momentum awal uptrend, WR 52.0%",
-        "Di atas MA200 — tren primer bullish",
-        "Asing beli bersih (Rp 2.6B)"
-      ],
-      "signals_negative": [
-        "Volume belum kering (132%)"
-      ],
-      "backtest_stats": {
-        "golden_setup_pf": "1.60x",
-        "golden_setup_ev": "+2.14%",
-        "golden_setup_wr": "48.8%",
-        "golden_setup_dd": "-5.5%",
-        "total_backtest": "467.390 hari (956 saham IHSG)",
-        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
-      },
-      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
-      "rank": 3
-    },
-    {
-      "ticker": "POLA",
-      "company": "Pool Advista Finance Tbk.",
-      "type": "WATCHLIST_SWING",
-      "score": 55,
-      "market_data": {
-        "close": 171.0,
-        "value_today": 12800826900,
-        "net_foreign": 445076900
-      },
-      "technical": {
-        "stage2": true,
-        "ma50_slope": "+10.4%/10d",
-        "dist_ma20": "+36.0%",
-        "squeeze": "51%",
-        "vol_ratio": "61%",
-        "rsi": 86.5,
-        "atr_pct": "9.7%",
-        "dist_52w_high": "-5.5%",
-        "ma20": 125.7,
-        "ma50": 103.26,
-        "ma200": 78.47
-      },
-      "trading_plan": {
-        "strategy": "Beli sekarang, hold max 20 hari",
-        "entry": 171,
-        "target": 188,
-        "target_pct": "+10%",
-        "stop_loss": 161,
-        "stop_loss_pct": "-6%",
-        "max_hold_days": 20,
-        "exit_rule": "Jual jika sentuh 188 (+10%), ATAU cut loss di 161 (-6%), ATAU jual di hari ke-20.",
-        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
-      },
-      "signals_positive": [
-        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +10.4%/10d",
-        "Squeeze moderat (51%)",
-        "Di atas MA200 — tren primer bullish",
-        "Dekat 52w high (-5.5%)",
-        "Asing beli bersih (Rp 0.4B)"
-      ],
-      "signals_negative": [
-        "Overextended (+36.0% di atas MA20)",
-        "RSI overbought (86)"
-      ],
-      "backtest_stats": {
-        "golden_setup_pf": "1.60x",
-        "golden_setup_ev": "+2.14%",
-        "golden_setup_wr": "48.8%",
-        "golden_setup_dd": "-5.5%",
-        "total_backtest": "467.390 hari (956 saham IHSG)",
-        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
-      },
-      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
-      "rank": 4
-    },
-    {
-      "ticker": "IDEA",
-      "company": "Idea Indonesia Akademi Tbk.",
-      "type": "WATCHLIST_SWING",
-      "score": 40,
-      "market_data": {
-        "close": 595.0,
-        "value_today": 16378105600,
-        "net_foreign": -99781900
-      },
-      "technical": {
-        "stage2": true,
-        "ma50_slope": "+33.3%/10d",
-        "dist_ma20": "+41.9%",
-        "squeeze": "68%",
-        "vol_ratio": "83%",
-        "rsi": 69.3,
-        "atr_pct": "10.1%",
-        "dist_52w_high": "+0.0%",
-        "ma20": 419.3,
-        "ma50": 292.02,
-        "ma200": 133.98
-      },
-      "trading_plan": {
-        "strategy": "Beli sekarang, hold max 20 hari",
-        "entry": 595,
-        "target": 655,
-        "target_pct": "+10%",
-        "stop_loss": 560,
-        "stop_loss_pct": "-6%",
-        "max_hold_days": 20,
-        "exit_rule": "Jual jika sentuh 655 (+10%), ATAU cut loss di 560 (-6%), ATAU jual di hari ke-20.",
-        "trailing_stop": "Aktifkan trailing stop setelah profit +5%"
-      },
-      "signals_positive": [
-        "Stage 2 Uptrend: Harga > MA50 > MA200, MA50 slope +33.3%/10d",
-        "Di atas MA200 — tren primer bullish",
-        "Dekat 52w high (+0.0%)"
-      ],
-      "signals_negative": [
-        "Overextended (+41.9% di atas MA20)",
-        "Belum squeeze (68%)",
-        "RSI overbought (69)"
-      ],
-      "backtest_stats": {
-        "golden_setup_pf": "1.60x",
-        "golden_setup_ev": "+2.14%",
-        "golden_setup_wr": "48.8%",
-        "golden_setup_dd": "-5.5%",
-        "total_backtest": "467.390 hari (956 saham IHSG)",
-        "bear_market_warning": "GAGAL di 2019, 2024, 2026"
-      },
-      "disclaimer": "⚠️ SWING WATCHLIST. PF=1.60x, EV=+2.14%. SL -6% KERAS. GAGAL di bear market — kill switch IHSG<MA200 aktif.",
-      "rank": 5
-    }
-  ],
+  "swing_trading": [],
   "trend_following": [],
   "position_trading": [
     {
@@ -583,18 +304,18 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-25 23:55:02 WIB",
-    "date": "2026-12-25",
+    "generated_at": "2026-12-26 00:15:10 WIB",
+    "date": "2026-12-26",
     "mode": "FULL_STOCKBIT",
-    "session_label": "MARKET_DAY",
+    "session_label": "PRE_MARKET_WEEKEND (Saturday)",
     "pipeline_version": "v7.0",
-    "session_warning": null,
+    "session_warning": "⚠️ Screening akhir pekan — referensi persiapan saja, bukan sinyal eksekusi.",
     "mode_warning": null,
     "intraday_count": 0,
     "ara_count": 2,
     "bsjp_count": 0,
     "bpjs_count": 0,
-    "swing_count": 5,
+    "swing_count": 0,
     "trend_count": 0,
     "position_count": 5,
     "ara_disclaimer": "Pipeline ARA v2: deteksi Tipe 1 (Continuation) & Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% dari ARA nyata) tidak terdeteksi dari OHLCV. Precision: 8-15%. Backtest wajib sebelum live trading.",
