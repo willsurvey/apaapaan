@@ -1,6 +1,6 @@
 {
   "status": "no_signal",
-  "generated_at": "2026-12-27 00:56:47 WIB",
+  "generated_at": "2026-12-27 01:06:48 WIB",
   "date": "2026-12-27",
   "mode": "FULL_STOCKBIT",
   "session_label": "PRE_MARKET_WEEKEND (Sunday)",
@@ -16,10 +16,10 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 962,
-    "after_liquidity": 68,
-    "after_accumulation": 17,
-    "after_trend": 2,
+    "universe": 348,
+    "after_liquidity": 0,
+    "after_accumulation": 0,
+    "after_trend": 0,
     "after_smc": 0,
     "after_entry": 0,
     "final": 0
