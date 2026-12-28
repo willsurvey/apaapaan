@@ -7,32 +7,9 @@
   "trend_following": [],
   "position_trading": [
     {
-      "ticker": "MPMX",
-      "company": "Mitra Pinasthika Mustika Tbk.",
-      "score": 65,
-      "close": 1060.0,
-      "near_52w_pct": 96.4,
-      "wk_rsi": 57.8,
-      "wk_adx": 44.6,
-      "mo_rsi": 84.3,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (96%) + Wk RSI (58) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (96%) — breakout potential",
-        "Monthly RSI kuat (84)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
       "ticker": "BSSR",
       "company": "Baramulti Suksessarana Tbk.",
-      "score": 65,
+      "score": 70,
       "close": 5150.0,
       "near_52w_pct": 97.6,
       "wk_rsi": 61.5,
@@ -47,7 +24,8 @@
         "Sangat dekat ATH (98%) — breakout potential",
         "Monthly RSI kuat (85)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
+        "Di atas MA200 Daily — tren primer bullish",
+        "Asing beli bersih (Rp 0.4B)"
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
@@ -76,21 +54,44 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "POLA",
-      "company": "Pool Advista Finance Tbk.",
-      "score": 60,
-      "close": 178.0,
-      "near_52w_pct": 89.4,
-      "wk_rsi": 74.3,
-      "wk_adx": 49.0,
-      "mo_rsi": 74.2,
+      "ticker": "MPMX",
+      "company": "Mitra Pinasthika Mustika Tbk.",
+      "score": 65,
+      "close": 1060.0,
+      "near_52w_pct": 96.4,
+      "wk_rsi": 57.8,
+      "wk_adx": 44.6,
+      "mo_rsi": 84.3,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (89%) + Wk RSI (74) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (74)",
+        "Near 52W High (96%) + Wk RSI (58) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
+        "Monthly RSI kuat (84)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
+      "ticker": "POLA",
+      "company": "Pool Advista Finance Tbk.",
+      "score": 60,
+      "close": 188.0,
+      "near_52w_pct": 94.5,
+      "wk_rsi": 74.3,
+      "wk_adx": 49.0,
+      "mo_rsi": 75.0,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (94%) + Wk RSI (74) + Wk ADX (49) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (75)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
         "Asing beli bersih (Rp 0.4B)"
@@ -102,18 +103,18 @@
       "ticker": "TRUK",
       "company": "Guna Timur Raya Tbk.",
       "score": 60,
-      "close": 6025.0,
-      "near_52w_pct": 86.1,
+      "close": 5950.0,
+      "near_52w_pct": 85.0,
       "wk_rsi": 78.9,
       "wk_adx": 52.2,
-      "mo_rsi": 91.8,
+      "mo_rsi": 90.8,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (86%) + Wk RSI (79) + Wk ADX (52) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (92)",
+        "Near 52W High (85%) + Wk RSI (79) + Wk ADX (52) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (91)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
         "Asing beli bersih (Rp 0.1B)"
@@ -124,7 +125,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-28 15:35:30 WIB",
+    "generated_at": "2026-12-28 15:53:34 WIB",
     "date": "2026-12-28",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -152,8 +153,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5171,
-    "ihsg_change_pct": -0.34,
+    "ihsg_close": 5173,
+    "ihsg_change_pct": -0.31,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -161,9 +162,9 @@
   },
   "screening_summary": {
     "universe": 962,
-    "after_liquidity": 63,
+    "after_liquidity": 65,
     "after_accumulation": 17,
-    "after_trend": 1,
+    "after_trend": 0,
     "after_smc": 0,
     "after_entry": 0,
     "final": 0
