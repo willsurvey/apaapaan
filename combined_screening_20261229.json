@@ -30,65 +30,21 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "POLA",
-      "company": "Pool Advista Finance Tbk.",
+      "ticker": "VOKS",
+      "company": "Voksel Electric Tbk.",
       "score": 55,
-      "close": 188.0,
-      "near_52w_pct": 94.5,
-      "wk_rsi": 80.0,
-      "wk_adx": 51.3,
-      "mo_rsi": 75.0,
+      "close": 630.0,
+      "near_52w_pct": 88.1,
+      "wk_rsi": 78.1,
+      "wk_adx": 47.3,
+      "mo_rsi": 74.9,
       "wk_obv_above_ma": true,
       "target_pct": 0.2,
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (94%) + Wk RSI (80) + Wk ADX (51) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (88%) + Wk RSI (78) + Wk ADX (47) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (75)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "DGNS",
-      "company": "Diagnos Laboratorium Utama Tbk",
-      "score": 55,
-      "close": 354.0,
-      "near_52w_pct": 85.9,
-      "wk_rsi": 69.8,
-      "wk_adx": 29.5,
-      "mo_rsi": 74.6,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (86%) + Wk RSI (70) + Wk ADX (29) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (75)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
-      "ticker": "DEWI",
-      "company": "Dewi Shri Farmindo Tbk.",
-      "score": 55,
-      "close": 286.0,
-      "near_52w_pct": 92.9,
-      "wk_rsi": 65.0,
-      "wk_adx": 44.8,
-      "mo_rsi": 77.0,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (93%) + Wk RSI (65) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (77)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -116,11 +72,57 @@
       ],
       "signals_negative": [],
       "pipeline": "position_trading"
+    },
+    {
+      "ticker": "MPMX",
+      "company": "Mitra Pinasthika Mustika Tbk.",
+      "score": 55,
+      "close": 1065.0,
+      "near_52w_pct": 96.8,
+      "wk_rsi": 60.5,
+      "wk_adx": 43.9,
+      "mo_rsi": 84.5,
+      "wk_obv_above_ma": false,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (97%) + Wk RSI (60) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (97%) — breakout potential",
+        "Monthly RSI kuat (85)",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [
+        "Weekly OBV di bawah MA20"
+      ],
+      "pipeline": "position_trading"
+    },
+    {
+      "ticker": "ASGR",
+      "company": "Astra Graphia Tbk.",
+      "score": 55,
+      "close": 2180.0,
+      "near_52w_pct": 89.3,
+      "wk_rsi": 72.4,
+      "wk_adx": 46.5,
+      "mo_rsi": 79.8,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (89%) + Wk RSI (72) + Wk ADX (47) — WR 38.7% (hit +20%, 60 hari)",
+        "Monthly RSI kuat (80)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
     }
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-29 08:13:31 WIB",
+    "generated_at": "2026-12-29 08:31:01 WIB",
     "date": "2026-12-29",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -156,7 +158,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 962,
+    "universe": 939,
     "after_liquidity": 0,
     "after_accumulation": 0,
     "after_trend": 0,
