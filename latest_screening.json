@@ -1,6 +1,6 @@
 {
   "status": "no_signal",
-  "generated_at": "2026-12-29 10:53:20 WIB",
+  "generated_at": "2026-12-29 11:14:00 WIB",
   "date": "2026-12-29",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -8,16 +8,16 @@
   "mode_warning": null,
   "total_saham": 0,
   "market_context": {
-    "ihsg_close": 5088,
-    "ihsg_change_pct": -1.66,
+    "ihsg_close": 5089,
+    "ihsg_change_pct": -1.64,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
-    "warning": "⚠️ IHSG turun -1.7% kemarin. Trading dengan sangat hati-hati."
+    "warning": "⚠️ IHSG turun -1.6% kemarin. Trading dengan sangat hati-hati."
   },
   "screening_summary": {
     "universe": 962,
-    "after_liquidity": 57,
+    "after_liquidity": 62,
     "after_accumulation": 10,
     "after_trend": 0,
     "after_smc": 0,
