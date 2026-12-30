@@ -1,29 +1,16 @@
 {
   "status": "no_signal",
-  "generated_at": "2026-12-31 00:53:51 WIB",
+  "generated_at": "2026-12-31 01:13:51 WIB",
   "date": "2026-12-31",
-  "mode": "FULL_STOCKBIT",
+  "mode": "YAHOO_ONLY",
   "session_label": "MARKET_DAY",
   "session_warning": null,
-  "mode_warning": null,
+  "mode_warning": "⚠️ TOKEN TIDAK TERSEDIA — Data terbatas (Yahoo Finance only)",
   "total_saham": 0,
   "market_context": {
-    "ihsg_close": 5120,
-    "ihsg_change_pct": -1.03,
-    "ihsg_trend": "BEARISH",
-    "ihsg_above_ma50": false,
-    "market_safe": true,
-    "warning": null
+    "market_safe": false
   },
-  "screening_summary": {
-    "universe": 962,
-    "after_liquidity": 70,
-    "after_accumulation": 36,
-    "after_trend": 3,
-    "after_smc": 1,
-    "after_entry": 1,
-    "final": 0
-  },
+  "screening_summary": {},
   "config": {
     "strategy": "Pre-Market Intraday — Limit Order",
     "data_sources": [
