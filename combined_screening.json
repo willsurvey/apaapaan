@@ -124,7 +124,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-30 17:54:41 WIB",
+    "generated_at": "2026-12-30 18:14:21 WIB",
     "date": "2026-12-30",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -160,9 +160,9 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 962,
+    "universe": 949,
     "after_liquidity": 70,
-    "after_accumulation": 34,
+    "after_accumulation": 36,
     "after_trend": 4,
     "after_smc": 2,
     "after_entry": 1,
