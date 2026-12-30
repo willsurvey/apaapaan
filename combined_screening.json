@@ -125,7 +125,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-31 01:47:15 WIB",
+    "generated_at": "2026-12-31 02:15:58 WIB",
     "date": "2026-12-31",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -161,12 +161,12 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 387,
-    "after_liquidity": 0,
-    "after_accumulation": 0,
-    "after_trend": 0,
-    "after_smc": 0,
-    "after_entry": 0,
+    "universe": 962,
+    "after_liquidity": 70,
+    "after_accumulation": 36,
+    "after_trend": 3,
+    "after_smc": 1,
+    "after_entry": 1,
     "final": 0
   },
   "config_ara": {
