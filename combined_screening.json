@@ -7,11 +7,34 @@
   "trend_following": [],
   "position_trading": [
     {
+      "ticker": "DEWI",
+      "company": "Dewi Shri Farmindo Tbk.",
+      "score": 65,
+      "close": 326.0,
+      "near_52w_pct": 99.4,
+      "wk_rsi": 68.8,
+      "wk_adx": 45.2,
+      "mo_rsi": 78.5,
+      "wk_obv_above_ma": true,
+      "target_pct": 0.2,
+      "stop_loss_pct": 0.1,
+      "max_hold_days": 60,
+      "signals_positive": [
+        "Near 52W High (99%) + Wk RSI (69) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (99%) — breakout potential",
+        "Monthly RSI kuat (79)",
+        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
+        "Di atas MA200 Daily — tren primer bullish"
+      ],
+      "signals_negative": [],
+      "pipeline": "position_trading"
+    },
+    {
       "ticker": "GULA",
       "company": "Aman Agrindo Tbk.",
       "score": 65,
-      "close": 885.0,
-      "near_52w_pct": 100.0,
+      "close": 880.0,
+      "near_52w_pct": 99.4,
       "wk_rsi": 56.7,
       "wk_adx": 32.4,
       "mo_rsi": 69.2,
@@ -20,8 +43,8 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (100%) + Wk RSI (57) + Wk ADX (32) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (100%) — breakout potential",
+        "Near 52W High (99%) + Wk RSI (57) + Wk ADX (32) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (99%) — breakout potential",
         "Monthly RSI kuat (69)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish"
@@ -33,8 +56,8 @@
       "ticker": "ULTJ",
       "company": "Ultra Jaya Milk Industry & Trading Company Tbk.",
       "score": 65,
-      "close": 2030.0,
-      "near_52w_pct": 97.3,
+      "close": 2020.0,
+      "near_52w_pct": 96.8,
       "wk_rsi": 57.1,
       "wk_adx": 30.0,
       "mo_rsi": 72.9,
@@ -56,8 +79,8 @@
       "ticker": "PKPK",
       "company": "Paragon Karya Perkasa Tbk",
       "score": 60,
-      "close": 695.0,
-      "near_52w_pct": 88.8,
+      "close": 675.0,
+      "near_52w_pct": 86.3,
       "wk_rsi": 62.1,
       "wk_adx": 45.5,
       "mo_rsi": 91.7,
@@ -66,7 +89,7 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (89%) + Wk RSI (62) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
+        "Near 52W High (86%) + Wk RSI (62) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
         "Monthly RSI kuat (92)",
         "Weekly OBV di atas MA20 — akumulasi jangka panjang",
         "Di atas MA200 Daily — tren primer bullish",
@@ -76,33 +99,11 @@
       "pipeline": "position_trading"
     },
     {
-      "ticker": "DEWI",
-      "company": "Dewi Shri Farmindo Tbk.",
-      "score": 55,
-      "close": 308.0,
-      "near_52w_pct": 93.9,
-      "wk_rsi": 68.8,
-      "wk_adx": 45.2,
-      "mo_rsi": 78.5,
-      "wk_obv_above_ma": true,
-      "target_pct": 0.2,
-      "stop_loss_pct": 0.1,
-      "max_hold_days": 60,
-      "signals_positive": [
-        "Near 52W High (94%) + Wk RSI (69) + Wk ADX (45) — WR 38.7% (hit +20%, 60 hari)",
-        "Monthly RSI kuat (79)",
-        "Weekly OBV di atas MA20 — akumulasi jangka panjang",
-        "Di atas MA200 Daily — tren primer bullish"
-      ],
-      "signals_negative": [],
-      "pipeline": "position_trading"
-    },
-    {
       "ticker": "MPMX",
       "company": "Mitra Pinasthika Mustika Tbk.",
       "score": 55,
-      "close": 1065.0,
-      "near_52w_pct": 96.8,
+      "close": 1055.0,
+      "near_52w_pct": 95.9,
       "wk_rsi": 60.5,
       "wk_adx": 43.6,
       "mo_rsi": 84.5,
@@ -111,8 +112,8 @@
       "stop_loss_pct": 0.1,
       "max_hold_days": 60,
       "signals_positive": [
-        "Near 52W High (97%) + Wk RSI (60) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
-        "Sangat dekat ATH (97%) — breakout potential",
+        "Near 52W High (96%) + Wk RSI (60) + Wk ADX (44) — WR 38.7% (hit +20%, 60 hari)",
+        "Sangat dekat ATH (96%) — breakout potential",
         "Monthly RSI kuat (85)",
         "Di atas MA200 Daily — tren primer bullish"
       ],
@@ -124,8 +125,8 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-30 23:54:49 WIB",
-    "date": "2026-12-30",
+    "generated_at": "2026-12-31 00:13:59 WIB",
+    "date": "2026-12-31",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
     "pipeline_version": "v7.0",
@@ -152,8 +153,8 @@
     }
   },
   "market_context": {
-    "ihsg_close": 5151,
-    "ihsg_change_pct": 0.6,
+    "ihsg_close": 5120,
+    "ihsg_change_pct": -1.03,
     "ihsg_trend": "BEARISH",
     "ihsg_above_ma50": false,
     "market_safe": true,
@@ -163,8 +164,8 @@
     "universe": 962,
     "after_liquidity": 70,
     "after_accumulation": 36,
-    "after_trend": 4,
-    "after_smc": 2,
+    "after_trend": 3,
+    "after_smc": 1,
     "after_entry": 1,
     "final": 0
   },
