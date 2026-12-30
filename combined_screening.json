@@ -90,7 +90,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:15 WIB"
+      "generated_at": "23:34 WIB"
     },
     {
       "ticker": "CMNP",
@@ -131,17 +131,17 @@
       "d1_date": "2026-12-30",
       "d1_close": 1350.0,
       "d1_open": 1260.0,
-      "d1_high": 1345.0,
+      "d1_high": 1350.0,
       "d1_low": 1240.0,
       "d1_change_pct": 8.43,
       "d1_vol_ratio_ma20": 6.91,
       "d1_vol_ratio_ma5": 4.41,
-      "d1_body_pct": 0.857,
-      "d1_upper_wick": -0.048,
-      "d1_lower_wick": 0.19,
-      "d1_close_pos": 1.048,
+      "d1_body_pct": 0.818,
+      "d1_upper_wick": 0.0,
+      "d1_lower_wick": 0.182,
+      "d1_close_pos": 1.0,
       "d1_bullish": true,
-      "d1_range_expansion": 2.16,
+      "d1_range_expansion": 2.26,
       "d1_value_rp": 431352000000,
       "d2_change_pct": -2.35,
       "d2_body_pct": 1.0,
@@ -162,7 +162,7 @@
         "Volume D-1 ekstrem: 6.9x MA20 (tier-2 ≥6x)",
         "Volume D-2 elevated: 2.3x MA20 (akumulasi dini)",
         "Continuation D-1: +8.4% vol 6.9x MA20",
-        "Range expansion: 2.2x avg-5d",
+        "Range expansion: 2.3x avg-5d",
         "Harga di atas MA20",
         "5d trend sehat: +11.6%",
         "Close intraday kuat: 1.00 (mendekati high harian)",
@@ -178,7 +178,7 @@
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:15 WIB"
+      "generated_at": "23:34 WIB"
     },
     {
       "ticker": "BOAT",
@@ -266,7 +266,7 @@
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "23:15 WIB"
+      "generated_at": "23:34 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -392,7 +392,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-30 23:15:45 WIB",
+    "generated_at": "2026-12-30 23:35:46 WIB",
     "date": "2026-12-30",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
