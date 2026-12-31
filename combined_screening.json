@@ -90,7 +90,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "09:13 WIB"
+      "generated_at": "09:34 WIB"
     },
     {
       "ticker": "CMNP",
@@ -178,7 +178,7 @@
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "09:13 WIB"
+      "generated_at": "09:33 WIB"
     },
     {
       "ticker": "BOAT",
@@ -266,7 +266,7 @@
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "09:13 WIB"
+      "generated_at": "09:33 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -392,7 +392,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-31 09:14:35 WIB",
+    "generated_at": "2026-12-31 09:35:03 WIB",
     "date": "2026-12-31",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -420,12 +420,12 @@
     }
   },
   "market_context": {
+    "ihsg_close": 5120,
+    "ihsg_change_pct": -1.03,
+    "ihsg_trend": "BEARISH",
+    "ihsg_above_ma50": false,
     "market_safe": true,
-    "warning": null,
-    "ihsg_trend": "UNKNOWN",
-    "ihsg_close": 0,
-    "ihsg_change_pct": 0,
-    "ihsg_above_ma50": true
+    "warning": null
   },
   "screening_summary": {
     "universe": 962,
