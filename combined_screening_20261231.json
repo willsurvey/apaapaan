@@ -124,7 +124,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-31 06:53:54 WIB",
+    "generated_at": "2026-12-31 07:16:21 WIB",
     "date": "2026-12-31",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
@@ -164,8 +164,8 @@
     "after_liquidity": 70,
     "after_accumulation": 36,
     "after_trend": 4,
-    "after_smc": 2,
-    "after_entry": 1,
+    "after_smc": 1,
+    "after_entry": 0,
     "final": 0
   },
   "config_ara": {
