@@ -1,6 +1,6 @@
 {
   "status": "no_signal",
-  "generated_at": "2027-01-01 01:43:48 WIB",
+  "generated_at": "2027-01-01 02:13:49 WIB",
   "date": "2027-01-01",
   "mode": "FULL_STOCKBIT",
   "session_label": "MARKET_DAY",
@@ -16,11 +16,11 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 61,
-    "after_liquidity": 0,
-    "after_accumulation": 0,
-    "after_trend": 0,
-    "after_smc": 0,
+    "universe": 962,
+    "after_liquidity": 70,
+    "after_accumulation": 36,
+    "after_trend": 4,
+    "after_smc": 1,
     "after_entry": 0,
     "final": 0
   },
