@@ -124,8 +124,8 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2026-12-31 23:53:42 WIB",
-    "date": "2026-12-31",
+    "generated_at": "2027-01-01 00:14:04 WIB",
+    "date": "2027-01-01",
     "mode": "FULL_STOCKBIT",
     "session_label": "MARKET_DAY",
     "pipeline_version": "v7.0",
@@ -160,7 +160,7 @@
     "warning": null
   },
   "screening_summary": {
-    "universe": 952,
+    "universe": 956,
     "after_liquidity": 70,
     "after_accumulation": 36,
     "after_trend": 4,
