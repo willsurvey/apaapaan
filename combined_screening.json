@@ -56,10 +56,10 @@
       "d2_body_pct": 0.167,
       "d2_vol_ratio_ma20": 0.47,
       "m1_last15_green": 10,
-      "m1_close_vs_vwap": -3.59,
+      "m1_close_vs_vwap": -3.58,
       "m1_close_pos_intra": 0.381,
       "m1_high_timing": 0.049,
-      "m1_n_bars": 264,
+      "m1_n_bars": 265,
       "m1_data_available": true,
       "above_ma20": false,
       "above_ma50": false,
@@ -87,7 +87,7 @@
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "08:53 WIB"
+      "generated_at": "09:13 WIB"
     },
     {
       "ticker": "ASPI",
@@ -144,10 +144,10 @@
       "d2_body_pct": 0.848,
       "d2_vol_ratio_ma20": 3.04,
       "m1_last15_green": 13,
-      "m1_close_vs_vwap": 0.9,
+      "m1_close_vs_vwap": 1.97,
       "m1_close_pos_intra": 1.0,
       "m1_high_timing": 0.0,
-      "m1_n_bars": 252,
+      "m1_n_bars": 251,
       "m1_data_available": true,
       "above_ma20": true,
       "above_ma50": true,
@@ -164,7 +164,7 @@
         "VCP Squeeze moderat D-1: 0.81x (range menyempit)",
         "Harga di atas MA20",
         "Close intraday kuat: 1.00 (mendekati high harian)",
-        "Close sedikit di atas VWAP: +0.9%",
+        "Close sedikit di atas VWAP: +2.0%",
         "Broker signal: Big Accumulation (+10 poin)"
       ],
       "signals_negative": [
@@ -178,7 +178,7 @@
         "SCREENER_TOP_VALUE"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "08:53 WIB"
+      "generated_at": "09:13 WIB"
     },
     {
       "ticker": "CMNP",
@@ -235,7 +235,7 @@
       "d2_body_pct": 1.0,
       "d2_vol_ratio_ma20": 2.27,
       "m1_last15_green": 14,
-      "m1_close_vs_vwap": 1.6,
+      "m1_close_vs_vwap": 1.76,
       "m1_close_pos_intra": 1.0,
       "m1_high_timing": 0.886,
       "m1_n_bars": 44,
@@ -254,7 +254,7 @@
         "Harga di atas MA20",
         "5d trend sehat: +11.6%",
         "Close intraday kuat: 1.00 (mendekati high harian)",
-        "Close sedikit di atas VWAP: +1.6%",
+        "Close sedikit di atas VWAP: +1.8%",
         "High intraday di akhir sesi (89%)",
         "Broker signal: Big Accumulation (+10 poin)"
       ],
@@ -266,7 +266,7 @@
         "GURU_94"
       ],
       "warning": "⚠️ FALSE SIGNAL RATE TINGGI (~85-90%). Pipeline ini mendeteksi Tipe 1 (Continuation) dan Tipe 2 (Silent Accumulation). Tipe 3 (Out of Nowhere, ~48% ARA nyata) TIDAK BISA dideteksi dari OHLCV. Gunakan sebagai WATCHLIST saja. Konfirmasi dengan broker flow, news, dan analisis manual sebelum eksekusi.",
-      "generated_at": "08:53 WIB"
+      "generated_at": "09:13 WIB"
     }
   ],
   "bsjp_beli_sore_jual_pagi": [],
@@ -392,7 +392,7 @@
   ],
   "meta": {
     "status": "success",
-    "generated_at": "2027-01-02 08:54:13 WIB",
+    "generated_at": "2027-01-02 09:13:57 WIB",
     "date": "2027-01-02",
     "mode": "FULL_STOCKBIT",
     "session_label": "PRE_MARKET_WEEKEND (Saturday)",
